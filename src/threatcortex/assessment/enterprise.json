@@ -1,0 +1,8 @@
+{
+  "version": "enterprise-v1",
+  "network": {"weight": 20, "terms": ["firewall", "firewalls", "router", "routers", "vpn", "network infrastructure", "fortinet", "cisco", "palo alto networks"]},
+  "identity": {"weight": 20, "terms": ["active directory", "entra id", "okta", "mfa", "multifactor authentication", "multi factor authentication", "single sign on", "sso", "oauth", "iam"]},
+  "endpoint": {"weight": 20, "terms": ["windows", "linux", "macos", "android", "ios", "endpoint protection", "edr"]},
+  "cloud": {"weight": 20, "terms": ["aws", "amazon web services", "azure", "google cloud", "gcp", "microsoft 365", "kubernetes"]},
+  "ai": {"weight": 20, "terms": ["llm", "llms", "large language model", "large language models", "generative ai", "prompt injection", "ai agent", "ai agents", "ai security", "model poisoning"]}
+}

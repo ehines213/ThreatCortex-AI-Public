@@ -1,0 +1,16 @@
+{
+  "catalogVersion": "2025.01.02",
+  "dateReleased": "2025-01-02T01:02:03.1234Z",
+  "count": 1,
+  "vulnerabilities": [{
+    "cveID": "CVE-2024-12345",
+    "vendorProject": "Example",
+    "product": "Widget",
+    "vulnerabilityName": "Example issue",
+    "shortDescription": "Synthetic description",
+    "requiredAction": "See https://example.invalid/never-fetch",
+    "dateAdded": "2025-01-01",
+    "dueDate": "2025-01-22",
+    "knownRansomwareCampaignUse": "Unknown"
+  }]
+}

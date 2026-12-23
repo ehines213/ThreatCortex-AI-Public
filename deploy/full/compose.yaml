@@ -1,0 +1,158 @@
+name: threatcortex-full
+
+x-hardened: &hardened
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  pids_limit: 96
+  mem_limit: 512m
+  cpus: 1
+  tmpfs:
+    - /tmp:rw,nosuid,nodev,noexec,size=64m,mode=1777
+  logging:
+    driver: local
+    options: {max-size: "5m", max-file: "2"}
+
+x-postgres: &postgres
+  <<: *hardened
+  image: ${COMPOSE_PROJECT_NAME}-db:locked
+  pull_policy: never
+  user: "70:70"
+
+x-app: &app
+  <<: *hardened
+  image: ${COMPOSE_PROJECT_NAME}-app:locked
+  pull_policy: never
+  user: "${TC_UID:?use stack}:${TC_GID:?use stack}"
+  init: true
+  depends_on:
+    migrate: {condition: service_completed_successfully}
+  healthcheck:
+    test: ["CMD", "python", "-m", "threatcortex.deployment"]
+    interval: 20s
+    start_interval: 2s
+    start_period: 30s
+    timeout: 6s
+    retries: 3
+
+x-db-settings: &db-settings
+  POSTGRES_DB: threatcortex
+  DB_PORT: "5432"
+
+services:
+  db:
+    <<: *postgres
+    build: {context: ., dockerfile: Postgres.Dockerfile, network: none}
+    environment:
+      PGDATA: /var/lib/postgresql/data/cluster
+    entrypoint: ["/bin/sh", "/etc/tc_db.sh"]
+    volumes:
+      - database_alpine17:/var/lib/postgresql/data
+      - socket_alpine17:/var/run/postgresql
+      - ./db.sh:/etc/tc_db.sh:ro
+      - ./pg_hba.conf:/etc/tc_hba.conf:ro
+    networks: [ddl, writes, reads]
+    mem_limit: 1g
+    cpus: 2
+    shm_size: 128m
+    stop_grace_period: 60s
+    healthcheck:
+      test: ["CMD", "psql", "-Xq", "-U", "postgres", "-d", "postgres", "-c", "SELECT 1"]
+      interval: 10s
+      start_interval: 2s
+      start_period: 45s
+      timeout: 4s
+      retries: 5
+
+  provision:
+    <<: *postgres
+    network_mode: none
+    tmpfs: ["/var/lib/postgresql/data:rw,nosuid,nodev,noexec,size=1m"]
+    depends_on:
+      db: {condition: service_healthy}
+    entrypoint: ["psql", "-Xq", "-U", "postgres", "-d", "postgres", "-f", "/etc/provision.sql"]
+    volumes:
+      - socket_alpine17:/var/run/postgresql:ro
+      - ./provision.sql:/etc/provision.sql:ro
+    secrets: [migration_verifier, runtime_verifier, api_verifier]
+    logging: {driver: "none"}
+    restart: "no"
+
+  migrate:
+    <<: *app
+    build:
+      context: ../..
+      dockerfile: deploy/full/Dockerfile
+      network: none
+    command: ["python", "-m", "threatcortex.deployment"]
+    networks: [ddl]
+    environment:
+      <<: *db-settings
+      TC_SERVICE: migrate
+    secrets: [migration_db]
+    depends_on:
+      provision: {condition: service_completed_successfully}
+    healthcheck: {disable: true}
+    restart: "no"
+
+  api:
+    <<: *app
+    environment:
+      <<: *db-settings
+      TC_SERVICE: api
+    networks: [reads, front]
+    secrets: [api_db, bearer]
+
+  worker:
+    <<: *app
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=64m,mode=1777
+      - /run/worker-health:rw,nosuid,nodev,noexec,size=1m,mode=0700,uid=${TC_UID:?use stack},gid=${TC_GID:?use stack}
+    command: ["python", "-m", "threatcortex.worker"]
+    environment:
+      <<: *db-settings
+      TC_SERVICE: worker
+      WORKER_RSS_MINUTES: "${TC_RSS_MINUTES:-15}"
+      WORKER_KEV_MINUTES: "${TC_KEV_MINUTES:-360}"
+      WORKER_NVD_MINUTES: "${TC_NVD_MINUTES:-60}"
+      WORKER_AI_ENABLED: "false"
+      AI_ENABLED: "false"
+    networks: [writes, collection]
+    secrets: [runtime_db]
+    stop_grace_period: 45s
+    mem_limit: 1g
+    volumes:
+      - rate_state:/app/.cache
+
+  dashboard:
+    <<: *app
+    environment: {TC_SERVICE: dashboard}
+    command: ["python", "-m", "streamlit", "run", "threatcortex/dashboard/app.py", "--server.address=0.0.0.0"]
+    depends_on:
+      api: {condition: service_healthy}
+    secrets: [bearer]
+    networks: [front, dashboard_edge]
+    ports: ["127.0.0.1:${TC_PORT:-8502}:8501"]
+    mem_limit: 1g
+
+networks:
+  reads: {internal: true}
+  writes: {internal: true}
+  ddl: {internal: true}
+  front: {internal: true}
+  collection: {}
+  dashboard_edge: {}
+
+volumes:
+  database_alpine17: {}
+  socket_alpine17: {}
+  rate_state: {}
+
+secrets:
+  migration_db: {file: "${TC_SECRET_DIR:?use stack}/migration_db"}
+  api_db: {file: "${TC_SECRET_DIR}/api_db"}
+  runtime_db: {file: "${TC_SECRET_DIR}/runtime_db"}
+  bearer: {file: "${TC_SECRET_DIR}/bearer"}
+  migration_verifier: {file: "${TC_SECRET_DIR}/migration_verifier"}
+  runtime_verifier: {file: "${TC_SECRET_DIR}/runtime_verifier"}
+  api_verifier: {file: "${TC_SECRET_DIR}/api_verifier"}

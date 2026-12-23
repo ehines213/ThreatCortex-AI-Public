@@ -1,0 +1,89 @@
+image,advisory,severity,baseline_packages,scout_fix,vendor_fix_or_status,rc_version,rc_match,decision,application_reachability,reference
+app,CVE-2026-107493,HIGH,openssl@3.0.22-1~deb12u2,not fixed,3.5.10-1~deb13u1,3.5.10-1~deb13u1,no,Trixie vendor fix installed,unverified,https://security-tracker.debian.org/tracker/CVE-2026-107493
+app,CVE-2026-107496,HIGH,openssl@3.0.22-1~deb12u2,not fixed,3.5.10-1~deb13u1,3.5.10-1~deb13u1,no,Trixie vendor fix installed,unverified,https://security-tracker.debian.org/tracker/CVE-2026-107496
+app,CVE-2026-111423,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-111423
+app,CVE-2026-112314,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-112314
+app,CVE-2026-112320,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-112320
+app,CVE-2026-112321,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-112321
+app,CVE-2026-112322,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-112322
+app,CVE-2026-112323,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-112323
+app,CVE-2026-119079,HIGH,krb5@1.20.1-2+deb12u5,not fixed,1.21.3-5+deb13u2,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-119079
+app,CVE-2026-119373,HIGH,sqlite3@3.40.1-2+deb12u2,not fixed,open,3.46.1-7+deb13u2,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-119373
+app,CVE-2026-119379,HIGH,sqlite3@3.40.1-2+deb12u2,not fixed,open,3.46.1-7+deb13u2,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-119379
+app,CVE-2026-119586,HIGH,sqlite3@3.40.1-2+deb12u2,not fixed,open,3.46.1-7+deb13u2,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-119586
+app,CVE-2026-137717,HIGH,krb5@1.20.1-2+deb12u5,not fixed,open,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-137717
+app,CVE-2026-144713,HIGH,krb5@1.20.1-2+deb12u5,not fixed,open,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-144713
+app,CVE-2026-144714,HIGH,krb5@1.20.1-2+deb12u5,not fixed,open,absent,no,Removed Debian Kerberos libraries,unverified,https://security-tracker.debian.org/tracker/CVE-2026-144714
+app,CVE-2026-146837,HIGH,glibc@2.36-9+deb12u15,not fixed,open,2.41-12+deb13u6,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-146837
+app,CVE-2026-146838,HIGH,glibc@2.36-9+deb12u15,not fixed,open,2.41-12+deb13u6,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-146838
+app,CVE-2026-148636,HIGH,perl@5.36.0-7+deb12u4,not fixed,open,5.40.1-6+deb13u1,yes,No distro fix. Affected modules absent in app inventory,unverified,https://security-tracker.debian.org/tracker/CVE-2026-148636
+app,CVE-2026-151128,CRITICAL,perl@5.36.0-7+deb12u4,not fixed,open,5.40.1-6+deb13u1,yes,No distro fix. Affected modules absent in app inventory,unverified,https://security-tracker.debian.org/tracker/CVE-2026-151128
+app,CVE-2026-151129,CRITICAL,perl@5.36.0-7+deb12u4,not fixed,open,5.40.1-6+deb13u1,yes,No distro fix. Affected modules absent in app inventory,unverified,https://security-tracker.debian.org/tracker/CVE-2026-151129
+app,CVE-2026-154739,HIGH,sqlite3@3.40.1-2+deb12u2,not fixed,open,3.46.1-7+deb13u2,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-154739
+app,CVE-2026-154740,HIGH,sqlite3@3.40.1-2+deb12u2,not fixed,open,3.46.1-7+deb13u2,no,Still open per Debian despite scan delta. Minor issue,unverified,https://security-tracker.debian.org/tracker/CVE-2026-154740
+app,CVE-2026-76844,HIGH,zlib@1:1.2.13.dfsg-1+deb12u1,not fixed,unrelated,1:1.3.dfsg+really1.3.1-1+deb13u1,no,Incorrect package. Debian identifies webpack-dev-middleware,unverified,https://security-tracker.debian.org/tracker/CVE-2026-76844
+app,CVE-2026-84243,HIGH,glibc@2.36-9+deb12u15,not fixed,2.41-12+deb13u6,2.41-12+deb13u6,no,Trixie vendor fix installed,unverified,https://security-tracker.debian.org/tracker/CVE-2026-84243
+app,CVE-2026-84786,HIGH,openssl@3.0.22-1~deb12u2,not fixed,3.5.10-1~deb13u1,3.5.10-1~deb13u1,no,Trixie vendor fix installed,unverified,https://security-tracker.debian.org/tracker/CVE-2026-84786
+db,CVE-2025-58187,HIGH,stdlib@1.24.6,1.24.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2025-4007
+db,CVE-2025-58188,HIGH,stdlib@1.24.6,1.24.8,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2025-4013
+db,CVE-2025-61723,HIGH,stdlib@1.24.6,1.24.8,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2025-4009
+db,CVE-2025-61725,HIGH,stdlib@1.24.6,1.24.8,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2025-4006
+db,CVE-2025-61726,HIGH,stdlib@1.24.6,1.24.12,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4341
+db,CVE-2025-61729,HIGH,stdlib@1.24.6,1.24.11,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2025-4155
+db,CVE-2025-68121,CRITICAL,stdlib@1.24.6,1.24.13,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4337
+db,CVE-2026-137717,HIGH,krb5@1.21.3-5+deb13u2 libkrb5support0@1.21.3-5+deb13u2,not fixed,open,1.21.3-5+deb13u2,yes,No distro fix. Libraries present without KDC,unverified,https://security-tracker.debian.org/tracker/CVE-2026-137717
+db,CVE-2026-144713,HIGH,krb5@1.21.3-5+deb13u2 libkrb5support0@1.21.3-5+deb13u2,not fixed,open,1.21.3-5+deb13u2,yes,No distro fix. Libraries present without KDC,unverified,https://security-tracker.debian.org/tracker/CVE-2026-144713
+db,CVE-2026-144714,HIGH,krb5@1.21.3-5+deb13u2 libkrb5support0@1.21.3-5+deb13u2,not fixed,open,1.21.3-5+deb13u2,yes,No distro fix. Libraries present without KDC,unverified,https://security-tracker.debian.org/tracker/CVE-2026-144714
+db,CVE-2026-148636,HIGH,perl-modules-5.40@5.40.1-6+deb13u1 perl@5.40.1-6+deb13u1,not fixed,open,5.40.1-6+deb13u1,yes,No distro fix. Modules present. DB hold,unverified,https://security-tracker.debian.org/tracker/CVE-2026-148636
+db,CVE-2026-151128,CRITICAL,perl-modules-5.40@5.40.1-6+deb13u1 perl@5.40.1-6+deb13u1,not fixed,open,5.40.1-6+deb13u1,yes,No distro fix. Modules present. DB hold,unverified,https://security-tracker.debian.org/tracker/CVE-2026-151128
+db,CVE-2026-151129,CRITICAL,perl-modules-5.40@5.40.1-6+deb13u1 perl@5.40.1-6+deb13u1,not fixed,open,5.40.1-6+deb13u1,yes,No distro fix. Modules present. DB hold,unverified,https://security-tracker.debian.org/tracker/CVE-2026-151129
+db,CVE-2026-25679,HIGH,stdlib@1.24.6,1.25.8,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4601
+db,CVE-2026-32280,HIGH,stdlib@1.24.6,1.25.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4947
+db,CVE-2026-32281,HIGH,stdlib@1.24.6,1.25.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4946
+db,CVE-2026-32283,HIGH,stdlib@1.24.6,1.25.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4870
+db,CVE-2026-33811,HIGH,stdlib@1.24.6,1.25.10,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4981
+db,CVE-2026-33814,HIGH,stdlib@1.24.6,1.25.10,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4918
+db,CVE-2026-33818,HIGH,stdlib@1.24.6,1.25.13,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-5972
+db,CVE-2026-39820,HIGH,stdlib@1.24.6,1.25.10,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4986
+db,CVE-2026-39821,CRITICAL,stdlib@1.24.6,1.25.13,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-5026
+db,CVE-2026-39822,HIGH,stdlib@1.24.6,1.25.12,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4970
+db,CVE-2026-39836,HIGH,stdlib@1.24.6,1.25.10,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4971
+db,CVE-2026-42499,HIGH,stdlib@1.24.6,1.25.10,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-4977
+db,CVE-2026-42504,HIGH,stdlib@1.24.6,1.25.11,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-5038
+db,CVE-2026-56853,HIGH,stdlib@1.24.6,1.25.13,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6089
+db,CVE-2026-56857,CRITICAL,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6604
+db,CVE-2026-56859,HIGH,stdlib@1.24.6,1.25.13,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6088
+db,CVE-2026-56862,HIGH,stdlib@1.24.6,1.25.13,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6090
+db,CVE-2026-56866,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6605
+db,CVE-2026-78659,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6603
+db,CVE-2026-78660,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6610
+db,CVE-2026-78663,CRITICAL,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6612
+db,CVE-2026-78667,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6609
+db,CVE-2026-78669,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6611
+db,CVE-2026-94439,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6613
+db,CVE-2026-94440,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6608
+db,CVE-2026-97031,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6607
+db,CVE-2026-97032,HIGH,stdlib@1.24.6,1.26.9,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-6617
+db,CVE-2026-97044,HIGH,stdlib@1.24.6,1.26.12,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-7051
+db,CVE-2026-97047,HIGH,stdlib@1.24.6,1.26.12,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-7052
+db,CVE-2026-97048,HIGH,stdlib@1.24.6,1.26.12,See Go ranges,absent,no,Removed gosu and its embedded Go runtime,unverified,https://pkg.go.dev/vuln/GO-2026-7037
+gateway,CVE-2025-7424,HIGH,libxslt@1.1.43-r4,1.1.45-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://www.cve.org/CVERecord?id=CVE-2025-7424
+gateway,CVE-2026-107891,HIGH,musl@1.2.6-r3,1.2.6-r6,1.2.6-r3,1.2.6-r3,yes,Vendor backport already installed. Scout range conflicts,unverified,https://security.alpinelinux.org/vuln/CVE-2026-107891
+gateway,CVE-2026-111484,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-111484.html
+gateway,CVE-2026-111878,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-111878.html
+gateway,CVE-2026-111950,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-111950.html
+gateway,CVE-2026-111951,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-111951.html
+gateway,CVE-2026-111952,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-111952.html
+gateway,CVE-2026-111954,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-111954.html
+gateway,CVE-2026-124334,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-124334.html
+gateway,CVE-2026-124747,HIGH,busybox@1.37.0-r31,1.38.0-r12,1.37.0-r35,1.37.0-r35,yes,Updated to vendor backport. Scout range conflicts,unverified,https://security.alpinelinux.org/vuln/CVE-2026-124747
+gateway,CVE-2026-125700,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-125700.html
+gateway,CVE-2026-125701,HIGH,curl@8.23.0-r0,8.24.0-r0,not listed in 3.24 main,absent,no,Removed by slim variant,unverified,https://curl.se/docs/CVE-2026-125701.html
+gateway,CVE-2026-140044,HIGH,busybox@1.37.0-r31,1.38.0-r9,1.37.0-r32,1.37.0-r35,yes,Updated to vendor backport. Scout range conflicts,unverified,https://security.alpinelinux.org/vuln/CVE-2026-140044
+gateway,CVE-2026-4738,CRITICAL,zlib@1.3.2-r1,1.4-r0,1.4-r0,1.4-r0,no,Updated to Alpine fix,unverified,https://security.alpinelinux.org/vuln/CVE-2026-4738
+gpu,CVE-2025-68973,HIGH,gnupg2@2.4.4-2ubuntu17,2.4.4-2ubuntu17.4,2.4.4-2ubuntu17.4,2.4.4-2ubuntu17,yes,Fix available in Noble. GPU hold pending tested rebuild,unverified,https://ubuntu.com/security/CVE-2025-68973
+gpu,CVE-2026-109518,HIGH,apt@2.7.14build2,2.8.4ubuntu0.1,2.8.4ubuntu0.1,2.7.14build2,yes,Fix available in Noble. GPU hold pending tested rebuild,unverified,https://ubuntu.com/security/CVE-2026-109518
+gpu,CVE-2026-136270,HIGH,glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13,2.39-0ubuntu8.13,2.39-0ubuntu8.3,yes,Fix available in Noble. GPU hold pending tested rebuild,unverified,https://ubuntu.com/security/CVE-2026-136270
+gpu,CVE-2026-150246,HIGH,shadow@1:4.13+dfsg1-4ubuntu3.2,1:4.13+dfsg1-4ubuntu3.4,1:4.13+dfsg1-4ubuntu3.4,1:4.13+dfsg1-4ubuntu3.2,yes,Fix available in Noble. GPU hold pending tested rebuild,unverified,https://ubuntu.com/security/CVE-2026-150246
+gpu,CVE-2026-45447,HIGH,openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11,3.0.13-0ubuntu3.11,3.0.13-0ubuntu3.5,yes,Fix available in Noble. GPU hold pending tested rebuild,unverified,https://ubuntu.com/security/CVE-2026-45447
+gpu,CVE-2026-84782,HIGH,openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16,3.0.13-0ubuntu3.16,3.0.13-0ubuntu3.5,yes,Fix available in Noble. GPU hold pending tested rebuild,unverified,https://ubuntu.com/security/CVE-2026-84782

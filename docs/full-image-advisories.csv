@@ -1,0 +1,689 @@
+image,advisory,severity,packages,fixed_version
+app,CVE-2005-2541,LOW,pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1,not fixed
+app,CVE-2007-5686,LOW,pkg:deb/debian/shadow@1%3A4.13.1%2Bdfsg1-0%2Bdeb12u1,not fixed
+app,CVE-2010-0928,LOW,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2010-4756,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2011-3374,LOW,pkg:deb/debian/apt@2.6.2,not fixed
+app,CVE-2011-3389,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2011-4116,LOW,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2013-4392,LOW,pkg:deb/debian/systemd@252.39-1~deb12u2,not fixed
+app,CVE-2017-18018,LOW,pkg:deb/debian/coreutils@9.1-1,not fixed
+app,CVE-2018-20796,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2018-5709,LOW,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2018-6829,LOW,pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1,not fixed
+app,CVE-2019-1010022,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2019-1010023,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2019-1010024,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2019-1010025,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2019-9192,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2021-45346,LOW,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2022-0563,LOW,pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u4,not fixed
+app,CVE-2022-27943,LOW,pkg:deb/debian/gcc-12@12.2.0-14%2Bdeb12u1,not fixed
+app,CVE-2022-3219,LOW,pkg:deb/debian/gnupg2@2.2.40-1.1%2Bdeb12u2,not fixed
+app,CVE-2023-31437,LOW,pkg:deb/debian/systemd@252.39-1~deb12u2,not fixed
+app,CVE-2023-31438,LOW,pkg:deb/debian/systemd@252.39-1~deb12u2,not fixed
+app,CVE-2023-31439,LOW,pkg:deb/debian/systemd@252.39-1~deb12u2,not fixed
+app,CVE-2023-31486,LOW,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2024-2236,LOW,pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1,not fixed
+app,CVE-2024-26458,LOW,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2024-26461,LOW,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2025-14104,LOW,pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u4,not fixed
+app,CVE-2025-27587,LOW,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2025-29088,LOW,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2025-45582,MEDIUM,pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1,not fixed
+app,CVE-2025-52099,LOW,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2025-5278,LOW,pkg:deb/debian/coreutils@9.1-1,not fixed
+app,CVE-2025-70873,LOW,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2025-8869,MEDIUM,pkg:pypi/pip@25.0.1,25.3
+app,CVE-2026-100290,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-102473,LOW,pkg:deb/debian/dash@0.5.12-2,not fixed
+app,CVE-2026-102474,LOW,pkg:deb/debian/dash@0.5.12-2,not fixed
+app,CVE-2026-104357,MEDIUM,pkg:deb/debian/libtirpc@1.3.3%2Bds-1,not fixed
+app,CVE-2026-107364,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-107493,HIGH,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2026-107496,HIGH,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2026-107884,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-111423,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112314,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112315,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112316,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112317,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112318,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112319,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112320,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112321,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112322,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-112323,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-118380,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-11850,LOW,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-119079,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-119371,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119372,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119373,HIGH,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119375,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119376,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119378,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119379,HIGH,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119586,HIGH,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-119591,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-120666,MEDIUM,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2026-121481,MEDIUM,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2026-121757,MEDIUM,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-124024,MEDIUM,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-131917,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-131918,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-13346,MEDIUM,pkg:pypi/pip@25.0.1,26.2.0
+app,CVE-2026-137717,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-137898,LOW,pkg:deb/debian/pam@1.5.2-6%2Bdeb12u3,not fixed
+app,CVE-2026-137940,MEDIUM,pkg:pypi/pillow@13.0.0,not fixed
+app,CVE-2026-138338,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-139841,MEDIUM,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-139842,MEDIUM,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-139843,MEDIUM,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-139845,MEDIUM,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-141999,UNSPECIFIED,pkg:deb/debian/libtirpc@1.3.3%2Bds-1,not fixed
+app,CVE-2026-144713,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-144714,HIGH,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-144716,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-145112,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-145576,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-145577,LOW,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-146837,HIGH,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-146838,HIGH,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-148636,HIGH,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-148716,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-151128,CRITICAL,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-151129,CRITICAL,pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4,not fixed
+app,CVE-2026-152923,UNSPECIFIED,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-154739,HIGH,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-154740,HIGH,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-154741,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-154742,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156327,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156328,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156329,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156330,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156331,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156332,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156333,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156334,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-156335,MEDIUM,pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2,not fixed
+app,CVE-2026-1703,LOW,pkg:pypi/pip@25.0.1,26.0
+app,CVE-2026-3219,MEDIUM,pkg:pypi/pip@25.0.1,26.1
+app,CVE-2026-53910,LOW,pkg:deb/debian/diffutils@1%3A3.8-4,not fixed
+app,CVE-2026-56391,LOW,pkg:deb/debian/coreutils@9.1-1,not fixed
+app,CVE-2026-56392,LOW,pkg:deb/debian/coreutils@9.1-1,not fixed
+app,CVE-2026-6357,MEDIUM,pkg:pypi/pip@25.0.1,26.1
+app,CVE-2026-67693,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2026-71199,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-71200,MEDIUM,pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5,not fixed
+app,CVE-2026-76844,HIGH,pkg:deb/debian/zlib@1%3A1.2.13.dfsg-1%2Bdeb12u1,not fixed
+app,CVE-2026-84243,HIGH,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-84786,HIGH,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2026-85231,MEDIUM,pkg:deb/debian/libtirpc@1.3.3%2Bds-1,not fixed
+app,CVE-2026-85977,MEDIUM,pkg:deb/debian/libtirpc@1.3.3%2Bds-1,not fixed
+app,CVE-2026-8643,MEDIUM,pkg:pypi/pip@25.0.1,26.1.2
+app,CVE-2026-86805,MEDIUM,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-88647,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2026-88648,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2026-95184,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2026-95209,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2026-95210,LOW,pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7,not fixed
+app,CVE-2026-95690,MEDIUM,pkg:deb/debian/openssl@3.0.22-1~deb12u2,not fixed
+app,CVE-2026-95818,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+app,CVE-2026-97399,LOW,pkg:deb/debian/glibc@2.36-9%2Bdeb12u15,not fixed
+db,CVE-2005-2541,LOW,pkg:deb/debian/tar@1.35%2Bdfsg-3.1,not fixed
+db,CVE-2007-5686,LOW,pkg:deb/debian/login.defs@1%3A4.17.5-0%2Bdeb13u1 pkg:deb/debian/passwd@1%3A4.17.5-0%2Bdeb13u1 pkg:deb/debian/shadow@1%3A4.17.5-0%2Bdeb13u1,not fixed
+db,CVE-2010-0928,LOW,pkg:deb/debian/openssl@3.5.10-1~deb13u1,not fixed
+db,CVE-2010-4756,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2011-3374,LOW,pkg:deb/debian/libapt-pkg7.0@3.0.4,not fixed
+db,CVE-2011-3389,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2011-4116,LOW,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2013-4392,LOW,pkg:deb/debian/systemd@257.13-1~deb13u1,not fixed
+db,CVE-2015-3276,LOW,pkg:deb/debian/libldap2@2.6.10%2Bdfsg-1 pkg:deb/debian/openldap@2.6.10%2Bdfsg-1,not fixed
+db,CVE-2015-9019,LOW,pkg:deb/debian/libxslt1.1@1.1.35-1.2%2Bdeb13u3 pkg:deb/debian/libxslt@1.1.35-1.2%2Bdeb13u3,not fixed
+db,CVE-2017-14159,LOW,pkg:deb/debian/libldap2@2.6.10%2Bdfsg-1 pkg:deb/debian/openldap@2.6.10%2Bdfsg-1,not fixed
+db,CVE-2017-17740,LOW,pkg:deb/debian/libldap2@2.6.10%2Bdfsg-1 pkg:deb/debian/openldap@2.6.10%2Bdfsg-1,not fixed
+db,CVE-2017-18018,LOW,pkg:deb/debian/coreutils@9.7-3,not fixed
+db,CVE-2018-20796,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2018-5709,LOW,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2018-6829,LOW,pkg:deb/debian/libgcrypt20@1.11.0-7%2Bdeb13u1,not fixed
+db,CVE-2019-1010022,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2019-1010023,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2019-1010024,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2019-1010025,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2019-9192,LOW,pkg:deb/debian/glibc@2.41-12%2Bdeb13u6 pkg:deb/debian/libc6@2.41-12%2Bdeb13u6 pkg:deb/debian/locales@2.41-12%2Bdeb13u6,not fixed
+db,CVE-2020-15719,LOW,pkg:deb/debian/libldap2@2.6.10%2Bdfsg-1 pkg:deb/debian/openldap@2.6.10%2Bdfsg-1,not fixed
+db,CVE-2021-45346,LOW,pkg:deb/debian/libsqlite3-0@3.46.1-7%2Bdeb13u2 pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2,not fixed
+db,CVE-2022-0563,LOW,pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1,not fixed
+db,CVE-2022-3219,LOW,pkg:deb/debian/gnupg2@2.4.7-21%2Bdeb13u1 pkg:deb/debian/gnupg@2.4.7-21%2Bdeb13u1 pkg:deb/debian/gpgsm@2.4.7-21%2Bdeb13u1%2Bb5,not fixed
+db,CVE-2023-31437,LOW,pkg:deb/debian/systemd@257.13-1~deb13u1,not fixed
+db,CVE-2023-31438,LOW,pkg:deb/debian/systemd@257.13-1~deb13u1,not fixed
+db,CVE-2023-31439,LOW,pkg:deb/debian/systemd@257.13-1~deb13u1,not fixed
+db,CVE-2024-2236,LOW,pkg:deb/debian/libgcrypt20@1.11.0-7%2Bdeb13u1,not fixed
+db,CVE-2024-26458,LOW,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2024-26461,LOW,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2025-12863,LOW,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2025-45582,MEDIUM,pkg:deb/debian/tar@1.35%2Bdfsg-3.1,not fixed
+db,CVE-2025-47912,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-5278,LOW,pkg:deb/debian/coreutils@9.7-3,not fixed
+db,CVE-2025-58183,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-58185,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-58186,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-58187,HIGH,pkg:golang/stdlib@1.24.6,1.24.9
+db,CVE-2025-58188,HIGH,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-58189,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-61723,HIGH,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-61724,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-61725,HIGH,pkg:golang/stdlib@1.24.6,1.24.8
+db,CVE-2025-61726,HIGH,pkg:golang/stdlib@1.24.6,1.24.12
+db,CVE-2025-61727,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.11
+db,CVE-2025-61728,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.12
+db,CVE-2025-61729,HIGH,pkg:golang/stdlib@1.24.6,1.24.11
+db,CVE-2025-61730,MEDIUM,pkg:golang/stdlib@1.24.6,1.24.12
+db,CVE-2025-68121,CRITICAL,pkg:golang/stdlib@1.24.6,1.24.13
+db,CVE-2025-70873,LOW,pkg:deb/debian/libsqlite3-0@3.46.1-7%2Bdeb13u2 pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2,not fixed
+db,CVE-2026-102473,LOW,pkg:deb/debian/dash@0.5.12-12,not fixed
+db,CVE-2026-102474,LOW,pkg:deb/debian/dash@0.5.12-12,not fixed
+db,CVE-2026-111943,MEDIUM,pkg:golang/stdlib@1.24.6,1.26.10
+db,CVE-2026-11979,LOW,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-129483,LOW,pkg:deb/debian/cyrus-sasl2@2.1.28%2Bdfsg1-9 pkg:deb/debian/libsasl2-modules-db@2.1.28%2Bdfsg1-9,not fixed
+db,CVE-2026-131917,MEDIUM,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-131918,MEDIUM,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-13573,LOW,pkg:deb/debian/libllvm19@1%3A19.1.7-3%2Bb1 pkg:deb/debian/llvm-toolchain-19@1%3A19.1.7-3,not fixed
+db,CVE-2026-13574,LOW,pkg:deb/debian/libllvm19@1%3A19.1.7-3%2Bb1 pkg:deb/debian/llvm-toolchain-19@1%3A19.1.7-3,not fixed
+db,CVE-2026-137067,MEDIUM,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137068,MEDIUM,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137069,MEDIUM,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137072,MEDIUM,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137073,LOW,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137074,LOW,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137075,LOW,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137082,MEDIUM,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-137717,HIGH,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-137898,LOW,pkg:deb/debian/libpam-runtime@1.7.0-5 pkg:deb/debian/libpam0g@1.7.0-5 pkg:deb/debian/pam@1.7.0-5,not fixed
+db,CVE-2026-138338,MEDIUM,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-139841,MEDIUM,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-139842,MEDIUM,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-139843,MEDIUM,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-139845,MEDIUM,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-144713,HIGH,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-144714,HIGH,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-144716,MEDIUM,pkg:deb/debian/krb5@1.21.3-5%2Bdeb13u2 pkg:deb/debian/libkrb5support0@1.21.3-5%2Bdeb13u2,not fixed
+db,CVE-2026-145754,MEDIUM,pkg:deb/debian/less@668-1,not fixed
+db,CVE-2026-148636,HIGH,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-151128,CRITICAL,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-151129,CRITICAL,pkg:deb/debian/perl-modules-5.40@5.40.1-6%2Bdeb13u1 pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1,not fixed
+db,CVE-2026-156182,MEDIUM,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-22185,LOW,pkg:deb/debian/libldap2@2.6.10%2Bdfsg-1 pkg:deb/debian/openldap@2.6.10%2Bdfsg-1,not fixed
+db,CVE-2026-25679,HIGH,pkg:golang/stdlib@1.24.6,1.25.8
+db,CVE-2026-27139,LOW,pkg:golang/stdlib@1.24.6,1.25.8
+db,CVE-2026-27142,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.8
+db,CVE-2026-27145,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.11
+db,CVE-2026-32280,HIGH,pkg:golang/stdlib@1.24.6,1.25.9
+db,CVE-2026-32281,HIGH,pkg:golang/stdlib@1.24.6,1.25.9
+db,CVE-2026-32282,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.9
+db,CVE-2026-32283,HIGH,pkg:golang/stdlib@1.24.6,1.25.9
+db,CVE-2026-32288,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.9
+db,CVE-2026-32289,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.9
+db,CVE-2026-33811,HIGH,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-33814,HIGH,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-33818,HIGH,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-39820,HIGH,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-39821,CRITICAL,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-39822,HIGH,pkg:golang/stdlib@1.24.6,1.25.12
+db,CVE-2026-39823,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-39824,LOW,pkg:golang/golang.org/x/sys@0.1.0,0.44.0
+db,CVE-2026-39825,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-39826,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-39836,HIGH,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-42499,HIGH,pkg:golang/stdlib@1.24.6,1.25.10
+db,CVE-2026-42504,HIGH,pkg:golang/stdlib@1.24.6,1.25.11
+db,CVE-2026-42505,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.12
+db,CVE-2026-42507,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.11
+db,CVE-2026-53910,LOW,pkg:deb/debian/diffutils@1%3A3.10-4,not fixed
+db,CVE-2026-56391,LOW,pkg:deb/debian/coreutils@9.7-3,not fixed
+db,CVE-2026-56392,LOW,pkg:deb/debian/coreutils@9.7-3,not fixed
+db,CVE-2026-56853,HIGH,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-56857,CRITICAL,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-56858,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-56859,HIGH,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-56860,MEDIUM,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-56862,HIGH,pkg:golang/stdlib@1.24.6,1.25.13
+db,CVE-2026-56866,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-67693,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2026-78659,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-78660,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-78663,CRITICAL,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-78667,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-78669,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-86141,LOW,pkg:deb/debian/libxml2@2.12.7%2Bdfsg%2Breally2.9.14-2.1%2Bdeb13u3,not fixed
+db,CVE-2026-88647,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2026-88648,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2026-94439,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-94440,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-94448,MEDIUM,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-95184,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2026-95209,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2026-95210,LOW,pkg:deb/debian/gnutls28@3.8.9-3%2Bdeb13u4 pkg:deb/debian/libgnutls30t64@3.8.9-3%2Bdeb13u4,not fixed
+db,CVE-2026-97030,MEDIUM,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-97031,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-97032,HIGH,pkg:golang/stdlib@1.24.6,1.26.9
+db,CVE-2026-97044,HIGH,pkg:golang/stdlib@1.24.6,1.26.12
+db,CVE-2026-97047,HIGH,pkg:golang/stdlib@1.24.6,1.26.12
+db,CVE-2026-97048,HIGH,pkg:golang/stdlib@1.24.6,1.26.12
+db,CVE-2026-97049,MEDIUM,pkg:golang/stdlib@1.24.6,1.26.12
+db,CVE-2026-97053,LOW,pkg:golang/stdlib@1.24.6,1.26.12
+db,CVE-2026-97054,MEDIUM,pkg:golang/stdlib@1.24.6,1.26.11
+gateway,CVE-2025-11731,LOW,pkg:apk/alpine/libxslt@1.1.43-r4,1.1.45-r0
+gateway,CVE-2025-60876,MEDIUM,pkg:apk/alpine/busybox@1.37.0-r31,1.38.0-r11
+gateway,CVE-2025-7424,HIGH,pkg:apk/alpine/libxslt@1.1.43-r4,1.1.45-r0
+gateway,CVE-2025-9714,MEDIUM,pkg:apk/alpine/libxslt@1.1.43-r4,1.1.45-r0
+gateway,CVE-2026-107891,HIGH,pkg:apk/alpine/musl@1.2.6-r3,1.2.6-r6
+gateway,CVE-2026-111480,MEDIUM,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111481,MEDIUM,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111484,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111878,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111950,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111951,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111952,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-111954,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-124333,UNSPECIFIED,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-124334,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-124747,HIGH,pkg:apk/alpine/busybox@1.37.0-r31,1.38.0-r12
+gateway,CVE-2026-125700,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-125701,HIGH,pkg:apk/alpine/curl@8.23.0-r0,8.24.0-r0
+gateway,CVE-2026-140044,HIGH,pkg:apk/alpine/busybox@1.37.0-r31,1.38.0-r9
+gateway,CVE-2026-38753,UNSPECIFIED,pkg:apk/alpine/busybox@1.37.0-r31,1.38.0-r10
+gateway,CVE-2026-38754,UNSPECIFIED,pkg:apk/alpine/busybox@1.37.0-r31,1.38.0-r2
+gateway,CVE-2026-38755,UNSPECIFIED,pkg:apk/alpine/busybox@1.37.0-r31,1.38.0-r13
+gateway,CVE-2026-4738,CRITICAL,pkg:apk/alpine/zlib@1.3.2-r1,1.4-r0
+gpu,CVE-2017-7475,LOW,pkg:deb/ubuntu/cairo@1.18.0-3build1,not fixed
+gpu,CVE-2018-1000520,LOW,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2018-10126,LOW,pkg:deb/ubuntu/libjpeg-turbo@2.1.5-2ubuntu2,not fixed
+gpu,CVE-2018-18064,LOW,pkg:deb/ubuntu/cairo@1.18.0-3build1,not fixed
+gpu,CVE-2023-26819,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2023-37769,MEDIUM,pkg:deb/ubuntu/pixman@0.42.2-1build1,not fixed
+gpu,CVE-2023-39328,MEDIUM,pkg:deb/ubuntu/openjpeg2@2.5.0-2ubuntu0.6,not fixed
+gpu,CVE-2023-39329,MEDIUM,pkg:deb/ubuntu/openjpeg2@2.5.0-2ubuntu0.6,not fixed
+gpu,CVE-2023-45927,LOW,pkg:deb/ubuntu/slang2@2.3.3-3ubuntu0.1,not fixed
+gpu,CVE-2023-49501,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-49502,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-49528,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-50007,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-50008,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-53154,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2023-6601,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-6602,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-6604,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2023-6605,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-10963,MEDIUM,pkg:deb/ubuntu/pam@1.5.3-5ubuntu5.1,1.5.3-5ubuntu5.5
+gpu,CVE-2024-12133,MEDIUM,pkg:deb/ubuntu/libtasn1-6@4.19.0-3build1,4.19.0-3ubuntu0.24.04.1
+gpu,CVE-2024-12243,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.3
+gpu,CVE-2024-2236,LOW,pkg:deb/ubuntu/libgcrypt20@1.10.3-2build1,1.10.3-2ubuntu0.2
+gpu,CVE-2024-31578,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-31582,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-31755,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2024-32230,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-35365,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-35366,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-35367,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-35368,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-36613,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-36616,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-36617,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-36618,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-36619,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2024-45157,LOW,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2024-52615,LOW,pkg:deb/ubuntu/avahi@0.8-13ubuntu6.3,not fixed
+gpu,CVE-2024-56406,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.1
+gpu,CVE-2024-56433,LOW,pkg:deb/ubuntu/shadow@1%3A4.13%2Bdfsg1-4ubuntu3.2,not fixed
+gpu,CVE-2024-7055,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-0395,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.4
+gpu,CVE-2025-0518,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-10256,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-12343,LOW,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-13151,MEDIUM,pkg:deb/ubuntu/libtasn1-6@4.19.0-3build1,4.19.0-3ubuntu0.24.04.2
+gpu,CVE-2025-1390,MEDIUM,pkg:deb/ubuntu/libcap2@1%3A2.66-5ubuntu2,1:2.66-5ubuntu2.2
+gpu,CVE-2025-14831,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.5
+gpu,CVE-2025-15281,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.7
+gpu,CVE-2025-15467,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2025-15649,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2025-1594,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-2173,MEDIUM,pkg:deb/ubuntu/zvbi@0.2.42-2,not fixed
+gpu,CVE-2025-2174,MEDIUM,pkg:deb/ubuntu/zvbi@0.2.42-2,not fixed
+gpu,CVE-2025-2175,MEDIUM,pkg:deb/ubuntu/zvbi@0.2.42-2,not fixed
+gpu,CVE-2025-2176,MEDIUM,pkg:deb/ubuntu/zvbi@0.2.42-2,not fixed
+gpu,CVE-2025-2177,MEDIUM,pkg:deb/ubuntu/zvbi@0.2.42-2,not fixed
+gpu,CVE-2025-22919,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-22921,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-25467,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5 pkg:deb/ubuntu/x264@2%3A0.164.3108%2Bgit31e19f9-1,not fixed
+gpu,CVE-2025-25473,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-27810,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2025-29087,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.3
+gpu,CVE-2025-29088,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.3
+gpu,CVE-2025-30258,MEDIUM,pkg:deb/ubuntu/gnupg2@2.4.4-2ubuntu17,2.4.4-2ubuntu17.2
+gpu,CVE-2025-31115,MEDIUM,pkg:deb/ubuntu/xz-utils@5.6.1%2Breally5.4.5-1build0.1,5.6.1+really5.4.5-1ubuntu0.2
+gpu,CVE-2025-3277,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.3
+gpu,CVE-2025-32988,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.4
+gpu,CVE-2025-32989,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.4
+gpu,CVE-2025-32990,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.4
+gpu,CVE-2025-40909,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.2
+gpu,CVE-2025-45582,MEDIUM,pkg:deb/ubuntu/tar@1.35%2Bdfsg-3build1,1.35+dfsg-3ubuntu0.2
+gpu,CVE-2025-47917,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2025-48965,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2025-50422,LOW,pkg:deb/ubuntu/cairo@1.18.0-3build1,not fixed
+gpu,CVE-2025-52099,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.3
+gpu,CVE-2025-52496,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2025-52497,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2025-5278,LOW,pkg:deb/ubuntu/coreutils@9.4-3ubuntu6,9.4-3ubuntu6.3
+gpu,CVE-2025-5702,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.5
+gpu,CVE-2025-57052,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2025-59529,MEDIUM,pkg:deb/ubuntu/avahi@0.8-13ubuntu6.3,not fixed
+gpu,CVE-2025-59728,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-59731,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-59732,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-59733,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-6020,MEDIUM,pkg:deb/ubuntu/pam@1.5.3-5ubuntu5.1,1.5.3-5ubuntu5.4
+gpu,CVE-2025-6141,LOW,pkg:deb/ubuntu/ncurses@6.4%2B20240113-1ubuntu2,6.4+20240113-1ubuntu2.2
+gpu,CVE-2025-6297,LOW,pkg:deb/ubuntu/dpkg@1.22.6ubuntu6.1,1.22.6ubuntu6.5
+gpu,CVE-2025-63757,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-6395,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.4
+gpu,CVE-2025-66382,MEDIUM,pkg:deb/ubuntu/expat@2.6.1-2ubuntu0.9,not fixed
+gpu,CVE-2025-68160,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2025-68973,HIGH,pkg:deb/ubuntu/gnupg2@2.4.4-2ubuntu17,2.4.4-2ubuntu17.4
+gpu,CVE-2025-69418,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2025-69419,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2025-69420,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2025-69421,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2025-6965,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.4
+gpu,CVE-2025-69720,LOW,pkg:deb/ubuntu/ncurses@6.4%2B20240113-1ubuntu2,6.4+20240113-1ubuntu2.1
+gpu,CVE-2025-7700,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2025-7709,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.5
+gpu,CVE-2025-8058,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.6
+gpu,CVE-2025-9230,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.6
+gpu,CVE-2025-9820,LOW,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.5
+gpu,CVE-2025-9951,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-0861,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.7
+gpu,CVE-2026-0915,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.7
+gpu,CVE-2026-100290,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13
+gpu,CVE-2026-102473,MEDIUM,pkg:deb/ubuntu/dash@0.5.12-6ubuntu5,not fixed
+gpu,CVE-2026-102474,MEDIUM,pkg:deb/ubuntu/dash@0.5.12-6ubuntu5,not fixed
+gpu,CVE-2026-103111,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-105712,LOW,pkg:deb/ubuntu/gnupg2@2.4.4-2ubuntu17,not fixed
+gpu,CVE-2026-107161,MEDIUM,pkg:deb/ubuntu/cyrus-sasl2@2.1.28%2Bdfsg1-5ubuntu3.1,2.1.28+dfsg1-5ubuntu3.2
+gpu,CVE-2026-107493,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.18
+gpu,CVE-2026-107496,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.18
+gpu,CVE-2026-109518,HIGH,pkg:deb/ubuntu/apt@2.7.14build2,2.8.4ubuntu0.1
+gpu,CVE-2026-110654,MEDIUM,pkg:deb/ubuntu/zvbi@0.2.42-2,not fixed
+gpu,CVE-2026-111152,MEDIUM,pkg:deb/ubuntu/game-music-emu@0.6.3-7build1,not fixed
+gpu,CVE-2026-111153,MEDIUM,pkg:deb/ubuntu/game-music-emu@0.6.3-7build1,not fixed
+gpu,CVE-2026-112060,MEDIUM,pkg:deb/ubuntu/rtmpdump@2.4%2B20151223.gitfa8646d.1-2build7,not fixed
+gpu,CVE-2026-112061,MEDIUM,pkg:deb/ubuntu/rtmpdump@2.4%2B20151223.gitfa8646d.1-2build7,not fixed
+gpu,CVE-2026-112282,MEDIUM,pkg:deb/ubuntu/libbluray@1%3A1.3.4-1build1,not fixed
+gpu,CVE-2026-112283,MEDIUM,pkg:deb/ubuntu/libbluray@1%3A1.3.4-1build1,not fixed
+gpu,CVE-2026-114690,MEDIUM,pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.2,not fixed
+gpu,CVE-2026-114691,MEDIUM,pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.2,not fixed
+gpu,CVE-2026-115455,MEDIUM,pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.2,not fixed
+gpu,CVE-2026-115456,MEDIUM,pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.2,not fixed
+gpu,CVE-2026-115489,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-115492,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-115493,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-115819,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13
+gpu,CVE-2026-116462,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-11822,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.6
+gpu,CVE-2026-11824,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.6
+gpu,CVE-2026-119371,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119372,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119373,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119374,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119375,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119376,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119377,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119378,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119379,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-119591,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.12
+gpu,CVE-2026-12087,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-121481,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,not fixed
+gpu,CVE-2026-121482,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.18
+gpu,CVE-2026-121757,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,not fixed
+gpu,CVE-2026-121758,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13
+gpu,CVE-2026-124024,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13
+gpu,CVE-2026-124851,MEDIUM,pkg:deb/ubuntu/libzstd@1.5.5%2Bdfsg2-2build1.1,1.5.5+dfsg2-2ubuntu0.1
+gpu,CVE-2026-125709,MEDIUM,pkg:deb/ubuntu/gcc-14@14.2.0-4ubuntu2~24.04.2,not fixed
+gpu,CVE-2026-126765,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13
+gpu,CVE-2026-12706,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-131917,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,not fixed
+gpu,CVE-2026-131918,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,1.20.1-6ubuntu2.13
+gpu,CVE-2026-132199,MEDIUM,pkg:deb/ubuntu/flac@1.4.3%2Bds-2.1ubuntu2,not fixed
+gpu,CVE-2026-13221,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-132857,MEDIUM,pkg:deb/ubuntu/flac@1.4.3%2Bds-2.1ubuntu2,not fixed
+gpu,CVE-2026-133306,MEDIUM,pkg:deb/ubuntu/libaacs@0.11.1-2build1,not fixed
+gpu,CVE-2026-136270,HIGH,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.13
+gpu,CVE-2026-137067,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137068,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137069,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137072,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137073,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137074,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137075,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137078,MEDIUM,pkg:deb/ubuntu/libvorbis@1.3.7-1build3,not fixed
+gpu,CVE-2026-137079,MEDIUM,pkg:deb/ubuntu/libvorbis@1.3.7-1build3,not fixed
+gpu,CVE-2026-137081,MEDIUM,pkg:deb/ubuntu/flac@1.4.3%2Bds-2.1ubuntu2,not fixed
+gpu,CVE-2026-137082,MEDIUM,pkg:deb/ubuntu/libxml2@2.9.14%2Bdfsg-1.3ubuntu3.10,not fixed
+gpu,CVE-2026-137326,MEDIUM,pkg:deb/ubuntu/icu@74.2-1ubuntu3.3,not fixed
+gpu,CVE-2026-13757,MEDIUM,pkg:deb/ubuntu/p11-kit@0.25.3-4ubuntu2.1,0.25.3-4ubuntu2.2
+gpu,CVE-2026-137717,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,1.20.1-6ubuntu2.13
+gpu,CVE-2026-138338,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,1.20.1-6ubuntu2.13
+gpu,CVE-2026-139841,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.9
+gpu,CVE-2026-139842,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.9
+gpu,CVE-2026-139843,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.9
+gpu,CVE-2026-139844,MEDIUM,pkg:deb/ubuntu/glib2.0@2.80.0-6ubuntu3.10,not fixed
+gpu,CVE-2026-139845,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.9
+gpu,CVE-2026-142205,MEDIUM,pkg:deb/ubuntu/pocketsphinx@0.8.0%2Breal5prealpha%2B1-15ubuntu5,not fixed
+gpu,CVE-2026-144713,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,1.20.1-6ubuntu2.13
+gpu,CVE-2026-144714,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,1.20.1-6ubuntu2.13
+gpu,CVE-2026-144716,MEDIUM,pkg:deb/ubuntu/krb5@1.20.1-6ubuntu2.12,1.20.1-6ubuntu2.13
+gpu,CVE-2026-145112,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,not fixed
+gpu,CVE-2026-145353,MEDIUM,pkg:deb/ubuntu/avahi@0.8-13ubuntu6.3,not fixed
+gpu,CVE-2026-145354,MEDIUM,pkg:deb/ubuntu/avahi@0.8-13ubuntu6.3,not fixed
+gpu,CVE-2026-146837,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,not fixed
+gpu,CVE-2026-146838,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,not fixed
+gpu,CVE-2026-147812,MEDIUM,pkg:deb/ubuntu/openjpeg2@2.5.0-2ubuntu0.6,not fixed
+gpu,CVE-2026-148636,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.8
+gpu,CVE-2026-150132,MEDIUM,pkg:deb/ubuntu/libcaca@0.99.beta20-4ubuntu0.2,0.99.beta20-4ubuntu0.3
+gpu,CVE-2026-150133,MEDIUM,pkg:deb/ubuntu/libcaca@0.99.beta20-4ubuntu0.2,0.99.beta20-4ubuntu0.3
+gpu,CVE-2026-150134,MEDIUM,pkg:deb/ubuntu/libcaca@0.99.beta20-4ubuntu0.2,0.99.beta20-4ubuntu0.3
+gpu,CVE-2026-150246,HIGH,pkg:deb/ubuntu/shadow@1%3A4.13%2Bdfsg1-4ubuntu3.2,1:4.13+dfsg1-4ubuntu3.4
+gpu,CVE-2026-151128,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.9
+gpu,CVE-2026-151129,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.9
+gpu,CVE-2026-151647,MEDIUM,pkg:deb/ubuntu/game-music-emu@0.6.3-7build1,not fixed
+gpu,CVE-2026-151648,MEDIUM,pkg:deb/ubuntu/game-music-emu@0.6.3-7build1,not fixed
+gpu,CVE-2026-154195,MEDIUM,pkg:deb/ubuntu/cryptsetup@2%3A2.7.0-1ubuntu4.2,not fixed
+gpu,CVE-2026-154197,MEDIUM,pkg:deb/ubuntu/cryptsetup@2%3A2.7.0-1ubuntu4.2,not fixed
+gpu,CVE-2026-15534,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.6
+gpu,CVE-2026-16554,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2026-16768,MEDIUM,pkg:deb/ubuntu/gdk-pixbuf@2.42.10%2Bdfsg-3ubuntu3.4,not fixed
+gpu,CVE-2026-18090,MEDIUM,pkg:deb/ubuntu/gdk-pixbuf@2.42.10%2Bdfsg-3ubuntu3.4,not fixed
+gpu,CVE-2026-18374,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.12
+gpu,CVE-2026-18477,MEDIUM,pkg:deb/ubuntu/tar@1.35%2Bdfsg-3build1,1.35+dfsg-3ubuntu0.5
+gpu,CVE-2026-18508,MEDIUM,pkg:deb/ubuntu/tar@1.35%2Bdfsg-3build1,1.35+dfsg-3ubuntu0.5
+gpu,CVE-2026-18938,MEDIUM,pkg:deb/ubuntu/p11-kit@0.25.3-4ubuntu2.1,0.25.3-4ubuntu2.2
+gpu,CVE-2026-19487,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.6
+gpu,CVE-2026-19499,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.9
+gpu,CVE-2026-19542,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.9
+gpu,CVE-2026-19617,MEDIUM,pkg:deb/ubuntu/lvm2@2.03.16-3ubuntu3.2,not fixed
+gpu,CVE-2026-2219,MEDIUM,pkg:deb/ubuntu/dpkg@1.22.6ubuntu6.1,not fixed
+gpu,CVE-2026-22795,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2026-22796,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.7
+gpu,CVE-2026-25835,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-27171,LOW,pkg:deb/ubuntu/zlib@1%3A1.3.dfsg-3.1ubuntu2.1,1:1.3.dfsg-3.1ubuntu2.2
+gpu,CVE-2026-28387,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.9
+gpu,CVE-2026-28388,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.9
+gpu,CVE-2026-28389,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.9
+gpu,CVE-2026-28390,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.9
+gpu,CVE-2026-29036,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2026-30754,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-30997,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-30998,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-30999,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-31789,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.9
+gpu,CVE-2026-31790,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.9
+gpu,CVE-2026-33845,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-33846,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-34180,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-34182,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-34743,LOW,pkg:deb/ubuntu/xz-utils@5.6.1%2Breally5.4.5-1build0.1,5.6.1+really5.4.5-1ubuntu0.3
+gpu,CVE-2026-34871,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-34877,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-35189,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16
+gpu,CVE-2026-35336,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-3832,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-3833,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-38343,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-38344,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-38346,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-38347,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-38348,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-38349,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-38350,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-39113,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.8
+gpu,CVE-2026-40228,LOW,pkg:deb/ubuntu/systemd@255.4-1ubuntu8.19,not fixed
+gpu,CVE-2026-4046,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-40558,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.8~surge1
+gpu,CVE-2026-40962,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-41989,MEDIUM,pkg:deb/ubuntu/libgcrypt20@1.10.3-2build1,1.10.3-2ubuntu0.1
+gpu,CVE-2026-41991,MEDIUM,pkg:deb/ubuntu/gzip@1.12-1ubuntu3,1.12-1ubuntu3.2
+gpu,CVE-2026-41992,MEDIUM,pkg:deb/ubuntu/gzip@1.12-1ubuntu3,1.12-1ubuntu3.2
+gpu,CVE-2026-42009,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42010,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42011,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42012,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42013,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42014,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42015,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-42250,LOW,pkg:deb/ubuntu/bzip2@1.0.8-5.1build0.1,1.0.8-5.1ubuntu0.1
+gpu,CVE-2026-42496,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.3
+gpu,CVE-2026-42497,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.3
+gpu,CVE-2026-42766,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-42767,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-42770,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-4437,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-4438,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-45445,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-45446,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-45447,HIGH,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-4878,MEDIUM,pkg:deb/ubuntu/libcap2@1%3A2.66-5ubuntu2,1:2.66-5ubuntu2.4
+gpu,CVE-2026-48959,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-48962,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-49300,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50581,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50582,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50584,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50585,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50586,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50587,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-50812,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.7
+gpu,CVE-2026-50813,MEDIUM,pkg:deb/ubuntu/sqlite3@3.45.1-1ubuntu2.1,3.45.1-1ubuntu2.7
+gpu,CVE-2026-5260,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-53910,MEDIUM,pkg:deb/ubuntu/diffutils@1%3A3.10-1build1,1:3.10-1ubuntu0.1
+gpu,CVE-2026-5419,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,3.8.3-1.1ubuntu3.6
+gpu,CVE-2026-5435,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-54371,MEDIUM,pkg:deb/ubuntu/attr@1%3A2.5.2-1build1,1:2.5.2-1ubuntu0.1
+gpu,CVE-2026-54411,MEDIUM,pkg:deb/ubuntu/pam@1.5.3-5ubuntu5.1,1.5.3-5ubuntu5.6
+gpu,CVE-2026-54435,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-5450,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-54559,MEDIUM,pkg:deb/ubuntu/sphinxbase@0.8%2B5prealpha%2B1-17build2,not fixed
+gpu,CVE-2026-54872,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16
+gpu,CVE-2026-54874,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.15
+gpu,CVE-2026-55868,MEDIUM,pkg:deb/ubuntu/srt@1.5.3-1build2,not fixed
+gpu,CVE-2026-55869,MEDIUM,pkg:deb/ubuntu/srt@1.5.3-1build2,not fixed
+gpu,CVE-2026-56438,MEDIUM,pkg:deb/ubuntu/libva@2.20.0-2ubuntu0.2,not fixed
+gpu,CVE-2026-5704,MEDIUM,pkg:deb/ubuntu/tar@1.35%2Bdfsg-3build1,1.35+dfsg-3ubuntu0.1
+gpu,CVE-2026-57062,LOW,pkg:deb/ubuntu/gnupg2@2.4.4-2ubuntu17,2.4.4-2ubuntu17.6
+gpu,CVE-2026-57432,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-57433,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-58049,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-5928,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-5958,MEDIUM,pkg:deb/ubuntu/sed@4.9-2build1,4.9-2ubuntu0.24.04.1
+gpu,CVE-2026-61627,MEDIUM,pkg:deb/ubuntu/libass@1%3A0.17.1-2build1,not fixed
+gpu,CVE-2026-6238,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.8
+gpu,CVE-2026-63072,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.15
+gpu,CVE-2026-63074,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.15
+gpu,CVE-2026-63076,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.15
+gpu,CVE-2026-6368,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.9
+gpu,CVE-2026-6385,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-64830,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-64832,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-64833,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-64834,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-64835,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-65703,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-65704,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-65705,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-65706,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-66036,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-66038,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-66039,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-67215,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2026-67216,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2026-67217,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2026-67693,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,not fixed
+gpu,CVE-2026-6791,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.9
+gpu,CVE-2026-7017,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-70628,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-70629,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-70630,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-70632,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-71212,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-7383,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-75141,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-75142,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-75143,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-75144,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-75146,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-75147,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-75803,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.15
+gpu,CVE-2026-75805,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16
+gpu,CVE-2026-75806,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16
+gpu,CVE-2026-77117,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.9
+gpu,CVE-2026-77696,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16
+gpu,CVE-2026-80489,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.9
+gpu,CVE-2026-82522,MEDIUM,pkg:deb/ubuntu/jpeg-xl@0.7.0-10.2ubuntu6.1,not fixed
+gpu,CVE-2026-82560,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.7
+gpu,CVE-2026-8376,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.3
+gpu,CVE-2026-84243,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.12
+gpu,CVE-2026-8461,MEDIUM,pkg:deb/ubuntu/ffmpeg@7%3A6.1.1-3ubuntu5,not fixed
+gpu,CVE-2026-84782,HIGH,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.16
+gpu,CVE-2026-84786,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.18
+gpu,CVE-2026-85091,MEDIUM,pkg:deb/ubuntu/zlib@1%3A1.3.dfsg-3.1ubuntu2.1,1:1.3.dfsg-3.1ubuntu2.3
+gpu,CVE-2026-86145,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-86469,MEDIUM,pkg:deb/ubuntu/glib2.0@2.80.0-6ubuntu3.10,not fixed
+gpu,CVE-2026-8674,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.12
+gpu,CVE-2026-86805,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.12
+gpu,CVE-2026-87876,MEDIUM,pkg:deb/ubuntu/cups@2.4.7-1.2ubuntu7.17,not fixed
+gpu,CVE-2026-87933,MEDIUM,pkg:deb/ubuntu/cjson@1.7.17-1,not fixed
+gpu,CVE-2026-88372,MEDIUM,pkg:deb/ubuntu/libsndfile@1.2.2-1ubuntu5.24.04.3,not fixed
+gpu,CVE-2026-88647,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,not fixed
+gpu,CVE-2026-88648,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,not fixed
+gpu,CVE-2026-89156,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-89157,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-89158,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-89160,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-89161,MEDIUM,pkg:deb/ubuntu/pcre2@10.42-4ubuntu2,10.42-4ubuntu2.2
+gpu,CVE-2026-90470,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-90475,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-9076,LOW,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,3.0.13-0ubuntu3.11
+gpu,CVE-2026-91094,MEDIUM,pkg:deb/ubuntu/dpkg@1.22.6ubuntu6.1,1.22.6ubuntu6.7
+gpu,CVE-2026-93776,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-93777,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-93835,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-93842,MEDIUM,pkg:deb/ubuntu/mbedtls@2.28.8-1,not fixed
+gpu,CVE-2026-95127,MEDIUM,pkg:deb/ubuntu/libass@1%3A0.17.1-2build1,not fixed
+gpu,CVE-2026-95184,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,not fixed
+gpu,CVE-2026-95209,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,not fixed
+gpu,CVE-2026-95210,MEDIUM,pkg:deb/ubuntu/gnutls28@3.8.3-1.1ubuntu3.2,not fixed
+gpu,CVE-2026-9538,MEDIUM,pkg:deb/ubuntu/perl@5.38.2-3.2build2,5.38.2-3.2ubuntu0.4
+gpu,CVE-2026-95690,MEDIUM,pkg:deb/ubuntu/openssl@3.0.13-0ubuntu3.5,not fixed
+gpu,CVE-2026-95818,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.12
+gpu,CVE-2026-97399,MEDIUM,pkg:deb/ubuntu/glibc@2.39-0ubuntu8.3,2.39-0ubuntu8.12

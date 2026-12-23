@@ -1,0 +1,55 @@
+rule,severity,file,original_line,classification,evidence,control,current_line
+B404,LOW,ci/security.py,4,false positive,Import alone does not execute a command,Review subprocess calls separately,4
+B603,LOW,ci/security.py,57,documented limitation,Trusted local executables run without a shell using fixed argument structure,Restrict executable origins and protect runner and probe source,57
+B608,MEDIUM,migrations/versions/0006_api.py,41,false positive,Migration revokes only fixed table and column constants,Keep SQL structure constant or allowlisted and bind data,41
+B404,LOW,scripts/accept_gpu.py,4,false positive,Import alone does not execute a command,Review subprocess calls separately,5
+B607,LOW,scripts/accept_gpu.py,18,confirmed weakness,Caller PATH selected privileged acceptance tools,Restrict tool resolution to system directories,removed
+B603,LOW,scripts/accept_gpu.py,18,documented limitation,Trusted local executables run without a shell using fixed argument structure,Restrict executable origins and protect runner and probe source,27
+B607,LOW,scripts/accept_gpu.py,35,confirmed weakness,Caller PATH selected privileged acceptance tools,Restrict tool resolution to system directories,removed
+B603,LOW,scripts/accept_gpu.py,35,documented limitation,Trusted local executables run without a shell using fixed argument structure,Restrict executable origins and protect runner and probe source,44
+B108,MEDIUM,scripts/accept_gpu.py,51,false positive,Container tmpfs mount option only. No host temporary file opened,Retain private nosuid noexec nodev mount,60
+B603,LOW,scripts/accept_gpu.py,72,documented limitation,Trusted local executables run without a shell using fixed argument structure,Restrict executable origins and protect runner and probe source,81
+B404,LOW,scripts/test_deployment.py,5,test-fixture finding,Harness imports subprocess for disposable Compose orchestration,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,5
+B607,LOW,scripts/test_deployment.py,59,test-fixture finding,Docker resolved via runner PATH in isolated tests,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,59
+B603,LOW,scripts/test_deployment.py,59,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,59
+B101,LOW,scripts/test_deployment.py,61,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,61
+B101,LOW,scripts/test_deployment.py,62,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,62
+B101,LOW,scripts/test_deployment.py,63,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,63
+B101,LOW,scripts/test_deployment.py,64,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,64
+B101,LOW,scripts/test_deployment.py,66,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,66
+B101,LOW,scripts/test_deployment.py,67,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,67
+B101,LOW,scripts/test_deployment.py,69,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,69
+B101,LOW,scripts/test_deployment.py,72,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,72
+B101,LOW,scripts/test_deployment.py,74,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,74
+B101,LOW,scripts/test_deployment.py,77,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,77
+B101,LOW,scripts/test_deployment.py,78,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,78
+B101,LOW,scripts/test_deployment.py,80,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,80
+B607,LOW,scripts/test_deployment.py,81,test-fixture finding,Docker resolved via runner PATH in isolated tests,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,81
+B603,LOW,scripts/test_deployment.py,81,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,81
+B101,LOW,scripts/test_deployment.py,82,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,82
+B101,LOW,scripts/test_deployment.py,92,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,92
+B101,LOW,scripts/test_deployment.py,93,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,93
+B101,LOW,scripts/test_deployment.py,94,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,94
+B101,LOW,scripts/test_deployment.py,96,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,96
+B101,LOW,scripts/test_deployment.py,102,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,102
+B101,LOW,scripts/test_deployment.py,105,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,105
+B101,LOW,scripts/test_deployment.py,113,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,113
+B603,LOW,scripts/test_deployment.py,128,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,128
+B607,LOW,scripts/test_deployment.py,132,test-fixture finding,Docker resolved via runner PATH in isolated tests,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,132
+B603,LOW,scripts/test_deployment.py,132,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,132
+B101,LOW,scripts/test_deployment.py,136,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,136
+B101,LOW,scripts/test_deployment.py,137,test-fixture finding,Smoke assertions run with an explicit optimization guard,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,137
+B603,LOW,scripts/test_deployment.py,142,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,142
+B607,LOW,scripts/test_deployment.py,146,test-fixture finding,Docker resolved via runner PATH in isolated tests,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,146
+B603,LOW,scripts/test_deployment.py,146,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,146
+B404,LOW,scripts/test_postgres.py,4,test-fixture finding,Harness imports subprocess for disposable Compose orchestration,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,4
+B603,LOW,scripts/test_postgres.py,16,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,16
+B603,LOW,scripts/test_postgres.py,21,test-fixture finding,Fixed argv harness uses random test project and synthetic inputs,Use disposable trusted runners and tool paths. Preserve assertion guard and teardown,21
+B104,MEDIUM,src/threatcortex/api/__main__.py,40,documented limitation,All interfaces only when TC_SERVICE selects internal API mode,No API host port. Keep service mode out of host launches,40
+B110,LOW,src/threatcortex/api/main.py,94,documented limitation,Failures become generic 503 responses. Diagnostics are limited,Retain redaction and monitor status counts,94
+B608,MEDIUM,src/threatcortex/api/queries.py,14,false positive,Fixed catalog and assessment SQL fragments,Keep SQL structure constant or allowlisted and bind data,14
+B608,MEDIUM,src/threatcortex/api/queries.py,26,false positive,Fixed catalog expression,Keep SQL structure constant or allowlisted and bind data,26
+B608,MEDIUM,src/threatcortex/api/queries.py,83,false positive,Allowlisted predicates sort and direction with bound filter values,Keep SQL structure constant or allowlisted and bind data,83
+B608,MEDIUM,src/threatcortex/api/queries.py,136,false positive,Fixed assessment join in grouped counts,Keep SQL structure constant or allowlisted and bind data,136
+B108,MEDIUM,src/threatcortex/deployment.py,8,confirmed weakness,Predictable heartbeat touch followed links in writable temporary directory,Private worker tmpfs and descriptor checks reject links,removed
+B405,LOW,src/threatcortex/ingestion/parse.py,4,false positive,ElementTree builds or serializes nodes. DefusedXMLParser handles input,Keep DTD entity and external-reference rejection tests,4

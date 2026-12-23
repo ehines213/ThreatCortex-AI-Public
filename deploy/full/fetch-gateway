@@ -1,0 +1,10 @@
+#!/bin/sh
+# Fetch public packages only. Build independently rechecks hashes and signatures.
+set -eu
+cd "$(dirname "$0")"
+mkdir -p apks
+while read -r hash path; do
+    curl --fail --silent --show-error --max-time 60 --output "$path" \
+        "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/${path##*/}"
+done < gateway.sha256
+sha256sum -c gateway.sha256

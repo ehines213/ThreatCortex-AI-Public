@@ -1,0 +1,12 @@
+#!/bin/sh
+# Stage only Ubuntu archive packages identified by the reviewed Noble lock.
+set -eu
+cd "$(dirname "$0")"
+xargs -P4 -n2 sh -ec '
+    case "$2" in pool/*/*.deb) ;; *) exit 1 ;; esac
+    if ! printf "%s  %s\n" "$1" "$2" | sha256sum --check --status 2>/dev/null; then
+        curl --fail --silent --show-error --retry 2 --max-time 90 --create-dirs \
+            --output "$2" "https://archive.ubuntu.com/ubuntu/$2"
+    fi
+' fetch < noble.sha256
+sha256sum -c noble.sha256

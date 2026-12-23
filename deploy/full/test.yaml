@@ -1,0 +1,10 @@
+# Disposable tests have no external collection route. Do not run --once.
+services:
+  worker:
+    environment:
+      WORKER_RSS_MINUTES: "10080"
+      WORKER_KEV_MINUTES: "10080"
+      WORKER_NVD_MINUTES: "10080"
+networks:
+  collection:
+    internal: true

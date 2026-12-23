@@ -1,0 +1,810 @@
+image,component,version,license_evidence,origin
+app,CPython,3.12.16,PSF-2.0,Python distribution
+app,adduser,3.152,GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,apt,3.0.4,GPL-2.0-or-later | curl | BSD-3-Clause | MIT | GPL-2.0-only,Trivy OS
+app,base-files,13.8+deb13u8,GPL-2.0-or-later | GPL-2.0-only | verbatim,Trivy OS
+app,base-passwd,3.6.7,GPL-2.0-only | public-domain,Trivy OS
+app,bash,5.2.37,GPL-3.0-or-later | GPL-3.0-only | GPL-3+ with Bison exception | GPL-2.0-or-later | GPL-2.0-only | GFDL-1.3-no-invariants-only | GFDL-1.3-only | Latex2e | BSD-4-Clause-UC | MIT | permissive,Trivy OS
+app,bsdutils,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,ca-certificates,20250419+deb13u1,GPL-2.0-or-later | GPL-2.0-only | MPL-2.0,Trivy OS
+app,coreutils,9.7,GPL-3.0-or-later | BSD-4-Clause-UC | GPL-3.0-only | ISC | FSFULLR | GFDL-1.3-no-invariants-only | GFDL-1.3-only,Trivy OS
+app,dash,0.5.12,BSD-3-Clause | public-domain | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,debconf,1.5.91,BSD-2-Clause,Trivy OS
+app,debian-archive-keyring,2025.1,GPL-2.0-or-later,Trivy OS
+app,debianutils,5.23.2,GPL-2.0-or-later | GPL-2.0-only | public-domain | SMAIL-GPL,Trivy OS
+app,diffutils,3.10,GPL-3.0-or-later | FSFULLR | LGPL-2.1-or-later | GPL-3.0-with-autoconf-exception+ | GPL-3.0-only | GPL-3+ with texinfo exception | LGPL-2.0-or-later | GPL-2.0-or-later | X11 | FSFAP | GFDL-1.3-no-invariants-only | LGPL-3.0-or-later | LGPL-3.0-only | public-domain | LGPL-2.0-only | LGPL-2.1-only | GPL-2.0-only | GFDL-1.3-only,Trivy OS
+app,dpkg,1.22.22,GPL-2.0-or-later | public-domain-s-s-d | GPL-2.0-only,Trivy OS
+app,findutils,4.10.0,GFDL-1.3-no-invariants-or-later | GPL-3.0-or-later | FSFAP | GPL-2+ with Autoconf-data exception | GPL-3+ with Autoconf-data exception | FSFULLR | GPL-2.0-or-later | X11 | public-domain | LGPL-2.1-or-later | GPL with automake exception | LGPL-2.0-or-later | LGPL-3.0-or-later | BSD-3-Clause | GPL-3+ with Bison-2.2 exception | LGPL-3.0-only | ISC | GFDL-1.3-only | GPL-2.0-only | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only,Trivy OS
+app,gcc-14-base,14.2.0,GPL-2.0-or-later | GPL-3.0-only | GFDL-1.2-only | Artistic-2.0 | LGPL-2.0-or-later,Trivy OS
+app,grep,3.11,GPL-3.0-or-later | GPL-3.0-only,Trivy OS
+app,gzip,1.13,GPL-3.0-or-later | GFDL-1.3+-no-invariant | FSF-manpages | GPL-3.0-only | GFDL-3,Trivy OS
+app,hostname,3.25,GPL-2.0-only,Trivy OS
+app,init-system-helpers,1.69~deb13u1,BSD-3-Clause | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,libacl1,2.3.2,GPL-2.0-or-later | GPL-2.0-only | LGPL-2.0-or-later | LGPL-2.1-only,Trivy OS
+app,libapt-pkg7.0,3.0.4,GPL-2.0-or-later | curl | BSD-3-Clause | MIT | GPL-2.0-only,Trivy OS
+app,libattr1,2.5.2,GPL-2.0-or-later | GPL-2.0-only | LGPL-2.0-or-later | LGPL-2.1-only,Trivy OS
+app,libaudit-common,4.0.2,GPL-2.0-only | LGPL-2.1-only | GPL-1.0-only,Trivy OS
+app,libaudit1,4.0.2,GPL-2.0-only | LGPL-2.1-only | GPL-1.0-only,Trivy OS
+app,libblkid1,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,libbsd0,0.12.2,BSD-3-Clause | BSD-3-clause-Regents | BSD-2-Clause-NetBSD | BSD-3-clause-author | BSD-3-clause-John-Birrell | BSD-5-clause-Peter-Wemm | BSD-2-Clause | BSD-2-clause-verbatim | BSD-2-clause-author | ISC | ISC-Original | MIT | public-domain | Beerware,Trivy OS
+app,libbz2-1.0,1.0.8,BSD-3-Clause | GPL-2.0-only,Trivy OS
+app,libc-bin,2.41,LGPL-2.1-or-later | LGPL-2.0-or-later | LGPL-2.1+-with-link-exception | LGPL-3.0-or-later | GPL-2.0-or-later | GPL-2+-with-link-exception | GPL-2.0-only | GPL-3.0-or-later | FSFAP | Carnegie | Inner-Net | MIT-like-Lord | BSD-like-Spencer | PCRE | BSD-3-clause-Carnegie | Unicode-DFS-2016 | BSL-1.0 | SunPro | CORE-MATH | BSD-3-clause-Berkeley | BSD-3-clause-WIDE | BSD-2-Clause | BSD-3-clause-Oracle | DEC | IBM | ISC | Univ-Coimbra | public-domain | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,libc6,2.41,LGPL-2.1-or-later | LGPL-2.0-or-later | LGPL-2.1+-with-link-exception | LGPL-3.0-or-later | GPL-2.0-or-later | GPL-2+-with-link-exception | GPL-2.0-only | GPL-3.0-or-later | FSFAP | Carnegie | Inner-Net | MIT-like-Lord | BSD-like-Spencer | PCRE | BSD-3-clause-Carnegie | Unicode-DFS-2016 | BSL-1.0 | SunPro | CORE-MATH | BSD-3-clause-Berkeley | BSD-3-clause-WIDE | BSD-2-Clause | BSD-3-clause-Oracle | DEC | IBM | ISC | Univ-Coimbra | public-domain | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,libcap-ng0,0.8.5,LGPL-2.1-or-later | GPL-2.0-or-later | GPL-3.0-only | LGPL-2.1-only | GPL-2.0-only,Trivy OS
+app,libcap2,2.75,BSD-3-Clause | GPL-2.0-only | GPL-2.0-or-later,Trivy OS
+app,libcrypt1,4.4.38,NOASSERTION,Trivy OS
+app,libdb5.3t64,5.3.28+dfsg2,Sleepycat | BSD-3-Clause | MS-PL | GPL-2.0-or-later | Artistic-2.0 | X11 | MIT-old | TCL-like | BSD-3-clause-fjord | GPL-3.0-only | Zlib,Trivy OS
+app,libdebconfclient0,0.280,BSD-2-Clause | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,libffi8,3.4.8,MIT | X11 | GPL-2.0-or-later | GPL-3.0-or-later | MPL-1.1 | LGPL-2.1-or-later | public-domain,Trivy OS
+app,libgcc-s1,14.2.0,NOASSERTION,Trivy OS
+app,libgdbm6t64,1.24,GPL-3.0-or-later | GPL-2.0-or-later | GFDL-1.3-no-invariants-or-later | GPL-3.0-only | GPL-2.0-only,Trivy OS
+app,libgmp10,6.3.0+dfsg,GPL-2.0-or-later | LGPL-3.0-or-later | GPL-3.0-or-later | GPL-3+ with Bison exception | GPL-2.0-only | GPL-3.0-only | LGPL-3.0-only,Trivy OS
+app,libhogweed6t64,3.10.1,LGPL-3.0-or-later | GPL-2.0-or-later | LGPL-2.0-or-later | LGPL-2.0-only | MIT | GPL-3.0-with-autoconf-exception+ | public-domain | GPL-2.0-only | GAP,Trivy OS
+app,liblastlog2-2,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,liblz4-1,1.10.0,GPL-2.0-or-later | BSD-2-Clause | GPL-2.0-only,Trivy OS
+app,liblzma5,5.8.1,0BSD | GPL-2.0-or-later | LGPL-2.1-or-later | FSFULLR | GPL-3.0-or-later-WITH-Autoconf-exception-macro | none | PD | permissive-nowarranty | FSFUL | noderivs | PD-debian | LGPL-2.1-only | GPL-2.0-only | GPL-3.0-only,Trivy OS
+app,libmd0,1.1.0,BSD-3-Clause | BSD-3-clause-Aaron-D-Gifford | BSD-2-Clause | BSD-2-Clause-NetBSD | ISC | Beerware | public-domain-md4 | public-domain-md5 | public-domain-sha1,Trivy OS
+app,libmount1,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,libncursesw6,6.5+20250216,NOASSERTION,Trivy OS
+app,libnettle8t64,3.10.1,LGPL-3.0-or-later | GPL-2.0-or-later | LGPL-2.0-or-later | LGPL-2.0-only | MIT | GPL-3.0-with-autoconf-exception+ | public-domain | GPL-2.0-only | GAP,Trivy OS
+app,libpam-modules,1.7.0,BSD-3-Clause | GPL-2.0-or-later | GPL-1.0-only | GPL-2.0-only | GPL-3.0-only | GPL-3+ with Bison exception | BSD-tcp_wrappers | LGPL-2.0-or-later | LGPL-2.0-only | public-domain | Beerware,Trivy OS
+app,libpam-modules-bin,1.7.0,BSD-3-Clause | GPL-2.0-or-later | GPL-1.0-only | GPL-2.0-only | GPL-3.0-only | GPL-3+ with Bison exception | BSD-tcp_wrappers | LGPL-2.0-or-later | LGPL-2.0-only | public-domain | Beerware,Trivy OS
+app,libpam-runtime,1.7.0,BSD-3-Clause | GPL-2.0-or-later | GPL-1.0-only | GPL-2.0-only | GPL-3.0-only | GPL-3+ with Bison exception | BSD-tcp_wrappers | LGPL-2.0-or-later | LGPL-2.0-only | public-domain | Beerware,Trivy OS
+app,libpam0g,1.7.0,BSD-3-Clause | GPL-2.0-or-later | GPL-1.0-only | GPL-2.0-only | GPL-3.0-only | GPL-3+ with Bison exception | BSD-tcp_wrappers | LGPL-2.0-or-later | LGPL-2.0-only | public-domain | Beerware,Trivy OS
+app,libpcre2-8-0,10.46,BSD-3-clause-Cambridge with BINARY LIBRARY-LIKE PACKAGES exception | BSD-3-Clause | X11 | BSD-2-Clause | public-domain,Trivy OS
+app,libreadline8t64,8.2,GPL-3.0-or-later | GPL-3.0-only | GPL-2.0-or-later | GPL-2.0-only | GFDL-1.3-no-invariants-or-later | GFDL-1.3-or-later | ISC-no-attribution,Trivy OS
+app,libseccomp2,2.6.0,LGPL-2.1-only,Trivy OS
+app,libselinux1,3.8.1,public-domain | GPL-2.0-only,Trivy OS
+app,libsemanage-common,3.8.1,LGPL-2.1-or-later | LGPL-2.1-only | GPL-2.0-only,Trivy OS
+app,libsemanage2,3.8.1,LGPL-2.1-or-later | LGPL-2.1-only | GPL-2.0-only,Trivy OS
+app,libsepol2,3.8.1,LGPL-2.1-or-later | LGPL-2.1-only | Zlib | GPL-2.0-only | GPL-2.0-or-later,Trivy OS
+app,libsmartcols1,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,libsqlite3-0,3.46.1,public-domain | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,libssl3t64,3.5.10,Apache-2.0 | Artistic-2.0 | GPL-1.0-or-later | GPL-1.0-only,Trivy OS
+app,libstdc++6,14.2.0,NOASSERTION,Trivy OS
+app,libsystemd0,257.13,LGPL-2.1-or-later | CC0-1.0 | GPL-2 with Linux-syscall-note exception | MIT | public-domain | GPL-2.0-or-later | GPL-2.0-only | LGPL-2.1-only,Trivy OS
+app,libtinfo6,6.5+20250216,MIT/X11 | X11 | BSD-3-Clause,Trivy OS
+app,libudev1,257.13,LGPL-2.1-or-later | CC0-1.0 | GPL-2 with Linux-syscall-note exception | MIT | public-domain | GPL-2.0-or-later | GPL-2.0-only | LGPL-2.1-only,Trivy OS
+app,libuuid1,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,libxxhash0,0.8.3,BSD-2-Clause | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,libzstd1,1.5.7+dfsg,BSD-3-Clause | GPL-2.0-only | Zlib | MIT,Trivy OS
+app,login,4.16.0-2+really2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,login.defs,4.17.5,BSD-3-Clause | GPL-1.0-only | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,mawk,1.3.4.20250131,GPL-2.0-only | X11 | CC-BY-3.0,Trivy OS
+app,mount,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,ncurses-base,6.5+20250216,MIT/X11 | X11 | BSD-3-Clause,Trivy OS
+app,ncurses-bin,6.5+20250216,MIT/X11 | X11 | BSD-3-Clause,Trivy OS
+app,netbase,6.5,GPL-2.0-only,Trivy OS
+app,openssl,3.5.10,Apache-2.0 | Artistic-2.0 | GPL-1.0-or-later | GPL-1.0-only,Trivy OS
+app,openssl-provider-legacy,3.5.10,Apache-2.0 | Artistic-2.0 | GPL-1.0-or-later | GPL-1.0-only,Trivy OS
+app,passwd,4.17.5,BSD-3-Clause | GPL-1.0-only | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,perl-base,5.40.1,GPL-1.0-or-later | Artistic-2.0 | MIT | REGCOMP | GPL-2.0-with-bison-exception+ | Unicode | BZIP | Zlib | GPL-2.0-or-later | FSFAP | BSD-3-clause-with-weird-numbering | CC0-1.0 | TEXT-TABS | BSD-4-clause-POWERDOG | BSD-3-clause-GENERIC | BSD-3-Clause | SDBM-PUBLIC-DOMAIN | DONT-CHANGE-THE-GPL | Artistic-dist | LGPL-2.1-only | GPL-1.0-only | GPL-2.0-only | Artistic-2,Trivy OS
+app,readline-common,8.2,GPL-3.0-or-later | GPL-3.0-only | GPL-2.0-or-later | GPL-2.0-only | GFDL-1.3-no-invariants-or-later | GFDL-1.3-or-later | ISC-no-attribution,Trivy OS
+app,sed,4.9,GPL-3.0-or-later | GPL-3.0-only | X11 | GFDL-1.3-no-invariants-or-later | GFDL-1.3-only | ISC | BSD-4-Clause-UC | BSL-1 | pcre,Trivy OS
+app,sqv,1.3.0,LGPL-2.0-or-later | LGPL-2.0-only,Trivy OS
+app,sysvinit-utils,3.14,GPL-2.0-or-later | LGPL-2.1-or-later | GPL-3.0-only | GPL-2.0-only | LGPL-2.1-only,Trivy OS
+app,tar,1.35+dfsg,GPL-3.0-or-later | GPL-3.0-only | GPL-3+ with Bison exception | LGPL-2.1-or-later | LGPL-2.1-only | LGPL-3.0-or-later | LGPL-3.0-only | GPL-2.0-or-later | GPL-2.0-only,Trivy OS
+app,tzdata,2026f,public-domain,Trivy OS
+app,util-linux,2.41.5,GPL-2.0-or-later | GPL-2.0-only | GPL-3.0-or-later | LGPL-2.1-or-later | public-domain | BSD-4-Clause | MIT | ISC | BSD-3-Clause | BSLA | LGPL-2.0-or-later | BSD-2-Clause | LGPL-3.0-or-later | GPL-3.0-only | LGPL-2.0-only | LGPL-2.1-only | LGPL-3.0-only,Trivy OS
+app,zlib1g,1.3.dfsg+really1.3.1,Zlib,Trivy OS
+db,.postgresql-rundeps,20261216.022527,NOASSERTION,Trivy OS
+db,PostgreSQL,17.12,PostgreSQL,upstream
+db,alpine-baselayout,3.8.0-r0,GPL-2.0-only,Trivy OS
+db,alpine-baselayout-data,3.8.0-r0,GPL-2.0-only,Trivy OS
+db,alpine-keys,2.6-r0,MIT,Trivy OS
+db,alpine-release,3.25.1-r0,MIT,Trivy OS
+db,apk-tools,3.0.12-r0,GPL-2.0-only,Trivy OS
+db,bash,5.3.9-r2,GPL-3.0-or-later,Trivy OS
+db,busybox,1.38.0-r13,GPL-2.0-only,Trivy OS
+db,busybox-binsh,1.38.0-r13,GPL-2.0-only,Trivy OS
+db,ca-certificates-bundle,20261020-r0,MPL-2.0 | MIT,Trivy OS
+db,gdbm,1.26-r0,GPL-3.0-or-later,Trivy OS
+db,icu-data-full,78.3-r0,ICU,Trivy OS
+db,icu-libs,78.3-r0,ICU,Trivy OS
+db,keyutils-libs,1.6.3-r4,GPL-2.0-or-later | LGPL-2.0-or-later,Trivy OS
+db,krb5-conf,1.0-r2,MIT,Trivy OS
+db,krb5-libs,1.22.5-r0,MIT,Trivy OS
+db,libapk,3.0.12-r0,GPL-2.0-only,Trivy OS
+db,libcom_err,1.47.4-r0,GPL-2.0-or-later | LGPL-2.0-or-later | BSD-3-Clause | MIT,Trivy OS
+db,libcrypto3,3.5.10-r0,Apache-2.0,Trivy OS
+db,libedit,20260512.3.1-r0,BSD-3-Clause,Trivy OS
+db,libffi,3.8.3-r0,MIT,Trivy OS
+db,libgcc,15.2.0-r9,GPL-2.0-or-later | LGPL-2.1-or-later,Trivy OS
+db,libldap,2.6.15-r0,OLDAP-2.8,Trivy OS
+db,libncursesw,6.6_p20261114-r0,X-11,Trivy OS
+db,libsasl,2.1.28-r9,BSD-3-Clause-Attribution | BSD-4-Clause,Trivy OS
+db,libssl3,3.5.10-r0,Apache-2.0,Trivy OS
+db,libstdc++,15.2.0-r9,GPL-2.0-or-later | LGPL-2.1-or-later,Trivy OS
+db,libuuid,2.42.4-r3,BSD-3-Clause,Trivy OS
+db,libverto,0.3.2-r2,MIT,Trivy OS
+db,libxml2,2.13.9-r5,MIT,Trivy OS
+db,libxslt,1.1.43-r4,X-11,Trivy OS
+db,llvm22-libs,22.1.8-r1,Apache-2.0,Trivy OS
+db,lz4-libs,1.10.0-r1,BSD-2-Clause | GPL-2.0-or-later,Trivy OS
+db,musl,1.2.6-r7,MIT,Trivy OS
+db,musl-utils,1.2.6-r7,MIT | BSD-2-Clause | GPL-2.0-or-later,Trivy OS
+db,ncurses-terminfo-base,6.6_p20261114-r0,X-11,Trivy OS
+db,nss_wrapper,1.1.12-r1,BSD-3-Clause,Trivy OS
+db,readline,8.3.3-r1,GPL-3.0-or-later,Trivy OS
+db,scanelf,1.3.11-r0,GPL-2.0-only,Trivy OS
+db,ssl_client,1.38.0-r13,GPL-2.0-only,Trivy OS
+db,tzdata,2026f-r0,Public-Domain,Trivy OS
+db,xz-libs,5.8.5-r0,GPL-2.0-or-later | 0BSD | Public-Domain | LGPL-2.1-or-later,Trivy OS
+db,zlib,1.4-r0,Zlib,Trivy OS
+db,zstd,1.6.0-r1,BSD-3-Clause | GPL-2.0-or-later,Trivy OS
+db,zstd-libs,1.6.0-r1,BSD-3-Clause | GPL-2.0-or-later,Trivy OS
+gateway,alpine-base,3.24.4-r0,MIT,Scout SPDX
+gateway,alpine-baselayout,3.7.2-r1,GPL-2.0-only,Scout SPDX
+gateway,alpine-baselayout-data,3.7.2-r1,GPL-2.0-only,Scout SPDX
+gateway,alpine-keys,2.6-r0,MIT,Scout SPDX
+gateway,alpine-release,3.24.4-r0,MIT,Scout SPDX
+gateway,apk-tools,3.0.9-r0,GPL-2.0-only,Scout SPDX
+gateway,busybox,1.37.0-r35,GPL-2.0-only,Scout SPDX
+gateway,busybox-binsh,1.37.0-r35,GPL-2.0-only,Scout SPDX
+gateway,ca-certificates,20261020-r0,MIT OR MPL-2.0,Scout SPDX
+gateway,ca-certificates-bundle,20261020-r0,MIT OR MPL-2.0,Scout SPDX
+gateway,gettext,1.0-r0,GPL-3.0-or-later OR LGPL-2.1-or-later OR MIT,Scout SPDX
+gateway,gettext-envsubst,1.0-r0,GPL-3.0-or-later OR LGPL-2.1-or-later OR MIT,Scout SPDX
+gateway,libapk,3.0.9-r0,GPL-2.0-only,Scout SPDX
+gateway,libcrypto3,3.5.10-r0,Apache-2.0,Scout SPDX
+gateway,libintl,1.0-r0,LGPL-2.1-or-later,Scout SPDX
+gateway,libssl3,3.5.10-r0,Apache-2.0,Scout SPDX
+gateway,musl,1.2.6-r3,MIT,Scout SPDX
+gateway,musl-utils,1.2.6-r3,BSD-2-Clause OR GPL-2.0-or-later OR MIT,Scout SPDX
+gateway,nginx,1.30.9-r1,NOASSERTION,Scout SPDX
+gateway,openssl,3.5.10-r0,Apache-2.0,Scout SPDX
+gateway,pax-utils,1.3.9-r1,GPL-2.0-only,Scout SPDX
+gateway,pcre2,10.49-r0,BSD-3-Clause,Scout SPDX
+gateway,scanelf,1.3.9-r1,GPL-2.0-only,Scout SPDX
+gateway,ssl_client,1.37.0-r35,GPL-2.0-only,Scout SPDX
+gateway,tzdata,2026f-r0,NOASSERTION,Scout SPDX
+gateway,zlib,1.4-r0,Zlib,Scout SPDX
+gpu,acl,2.3.2-1build1.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,Scout SPDX
+gpu,adduser,3.137ubuntu1,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,adwaita-icon-theme,46.0-1,NOASSERTION,Scout SPDX
+gpu,alsa-lib,1.2.11-1ubuntu0.6,LGPL-2.1-only,Scout SPDX
+gpu,alsa-topology-conf,1.2.5.1-2,BSD-3-Clause,Scout SPDX
+gpu,alsa-ucm-conf,1.2.10-1ubuntu5.16,BSD-3-Clause,Scout SPDX
+gpu,aom,3.8.2-2ubuntu0.2,BSD-2-Clause OR BSD-3-Clause OR ISC,Scout SPDX
+gpu,apparmor,4.0.1really4.0.1-0ubuntu0.24.04.9,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,apt,2.8.4ubuntu0.1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,argon2,0~20190702+dfsg-4build1,Apache-2.0,Scout SPDX
+gpu,at-spi2-common,2.52.0-1build1,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,at-spi2-core,2.52.0-1build1,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,attr,1:2.5.2-1ubuntu0.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,Scout SPDX
+gpu,audit,1:3.1.2-2.1ubuntu0.1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,Scout SPDX
+gpu,avahi,0.8-13ubuntu6.3,NOASSERTION,Scout SPDX
+gpu,base-files,13ubuntu10.5,NOASSERTION,Scout SPDX
+gpu,base-passwd,3.6.3build1,GPL-2.0-only,Scout SPDX
+gpu,bash,5.2.21-2ubuntu4,BSD-4-Clause-UC OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR Latex2e,Scout SPDX
+gpu,brotli,1.1.0-2ubuntu0.1,MIT,Scout SPDX
+gpu,bsdutils,1:2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,bzip2,1.0.8-5.1ubuntu0.1,GPL-2.0-only,Scout SPDX
+gpu,ca-certificates,20261130ubuntu0.24.04.1,GPL-2.0-only OR GPL-2.0-or-later OR MPL-2.0,Scout SPDX
+gpu,cairo,1.18.0-3build1,NOASSERTION,Scout SPDX
+gpu,cdebconf,0.271ubuntu3,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,chromaprint,1.5.1-5,BSD-3-Clause OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,cjson,1.7.17-1,Apache-2.0 OR MIT,Scout SPDX
+gpu,codec2,1.2.0-2build1,LGPL-2.1-only,Scout SPDX
+gpu,colord,1.4.7-1build2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-or-later,Scout SPDX
+gpu,coreutils,9.4-3ubuntu6.3,BSD-4-Clause-UC OR FSFULLR OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC,Scout SPDX
+gpu,cryptsetup,2:2.7.0-1ubuntu4.2,Apache-2.0 OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,cuda-compat-12-8,570.124.06-0ubuntu1,NOASSERTION,Scout SPDX
+gpu,cuda-cudart,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-cudart-12-8,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-drivers,570.124.06-0ubuntu1,NOASSERTION,Scout SPDX
+gpu,cuda-libraries-12-8,12.8.1-1,NOASSERTION,Scout SPDX
+gpu,cuda-nvrtc,12.8.93-1,NOASSERTION,Scout SPDX
+gpu,cuda-nvrtc-12-8,12.8.93-1,NOASSERTION,Scout SPDX
+gpu,cuda-nvtx,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-nvtx-12-8,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-opencl,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-opencl-12-8,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-toolkit-12-8-config-common,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-toolkit-12-config-common,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cuda-toolkit-config-common,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,cups,2.4.7-1.2ubuntu7.17,Apache-2.0 OR BSD-2-Clause OR FSFUL OR Zlib,Scout SPDX
+gpu,curl,8.5.0-2ubuntu10.17,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl,Scout SPDX
+gpu,cyrus-sasl2,2.1.28+dfsg1-5ubuntu3.2,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD,Scout SPDX
+gpu,dash,0.5.12-6ubuntu5,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,dav1d,1.4.1-1build1,BSD-2-Clause OR ISC,Scout SPDX
+gpu,db5.3,5.3.28+dfsg2-7,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,Scout SPDX
+gpu,dbus,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,dbus-bin,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,dbus-daemon,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,dbus-python,1.3.2,NOASSERTION,Scout SPDX
+gpu,dbus-python,1.3.2-5build3,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,dbus-session-bus-common,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,dbus-system-bus-common,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,dbus-user-session,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,dconf,0.40.0-4ubuntu0.1,GPL-3.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,dconf-gsettings-backend,0.40.0-4ubuntu0.1,GPL-3.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,dconf-service,0.40.0-4ubuntu0.1,GPL-3.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,debconf,1.5.86ubuntu1,BSD-2-Clause,Scout SPDX
+gpu,debianutils,5.17build1,GPL-2.0-only OR GPL-2.0-or-later OR SMAIL-GPL,Scout SPDX
+gpu,diffutils,1:3.10-1ubuntu0.1,FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,Scout SPDX
+gpu,dirmngr,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,dmsetup,2:1.02.185-3ubuntu3.2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,Scout SPDX
+gpu,dpkg,1.22.6ubuntu6.7,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,e2fsprogs,1.47.0-2.4~exp1ubuntu4.1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,Scout SPDX
+gpu,elfutils,0.190-1.1ubuntu0.2,BSD-2-Clause OR GFDL-1.3-only OR GPL-2.0-only OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,expat,2.6.1-2ubuntu0.9,MIT,Scout SPDX
+gpu,ffmpeg,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,fftw3,3.3.10-1ubuntu3,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,findutils,4.9.0-5build1,BSD-3-Clause OR FSFAP OR FSFULLR OR GFDL-1.3-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,Scout SPDX
+gpu,flac,1.4.3+ds-2.1ubuntu2,BSD-3-Clause OR GFDL-1.1-or-later OR GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,flite,2.2-6build3,NOASSERTION,Scout SPDX
+gpu,fontconfig,2.15.0-1.1ubuntu2,HPND-sell-variant,Scout SPDX
+gpu,fontconfig-config,2.15.0-1.1ubuntu2,HPND-sell-variant,Scout SPDX
+gpu,fonts-dejavu,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,fonts-dejavu-core,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,fonts-dejavu-mono,2.37-8,Bitstream-Vera OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,freetype,2.13.2+dfsg-1ubuntu0.2,BSD-3-Clause OR BSL-1.0 OR FSFAP OR FTL OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-Modern-Variant OR Zlib,Scout SPDX
+gpu,fribidi,1.0.13-3build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,game-music-emu,0.6.3-7build1,LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,Scout SPDX
+gpu,gcc-14,14.2.0-4ubuntu2~24.04.2,NOASSERTION,Scout SPDX
+gpu,gcc-14-base,14.2.0-4ubuntu2~24.04.2,NOASSERTION,Scout SPDX
+gpu,gdk-pixbuf,2.42.10+dfsg-3ubuntu3.4,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,gir1.2-girepository-2.0,1.80.1-1,AFL-2.0 OR Apache-2.0 OR BSD-2-Clause OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFAP OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,gir1.2-glib-2.0,2.80.0-6ubuntu3.10,AFL-2.0 OR Apache-2.0 OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,glib2.0,2.80.0-6ubuntu3.10,AFL-2.0 OR Apache-2.0 OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,glibc,2.39-0ubuntu8.13,NOASSERTION,Scout SPDX
+gpu,gmp,2:6.3.0+dfsg-2ubuntu6.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gnupg,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gnupg-utils,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gnupg2,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gnutls28,3.8.3-1.1ubuntu3.6,NOASSERTION,Scout SPDX
+gpu,gobject-introspection,1.80.1-1,AFL-2.0 OR Apache-2.0 OR BSD-2-Clause OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFAP OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,gpg,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gpg-agent,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gpgconf,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gpgsm,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,gpgv,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,graphite2,1.3.14-2ubuntu0.24.04.1,GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MPL-1.1,Scout SPDX
+gpu,grep,3.11-4build1,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,gsettings-desktop-schemas,46.1-0ubuntu1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,gtk+3.0,3.24.41-4ubuntu1.3,Apache-2.0 OR CC-BY-SA-4.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR SWL OR ZPL-2.1,Scout SPDX
+gpu,gtk-update-icon-cache,3.24.41-4ubuntu1.3,Apache-2.0 OR CC-BY-SA-4.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR SWL OR ZPL-2.1,Scout SPDX
+gpu,gzip,1.12-1ubuntu3.2,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,harfbuzz,8.3.0-2ubuntu0.1,Apache-2.0 OR CC0-1.0 OR FSFAP OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT OR OFL-1.1,Scout SPDX
+gpu,hicolor-icon-theme,0.17-2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,highway,1.0.7-8.1build1,Apache-2.0,Scout SPDX
+gpu,hostname,3.23+nmu2ubuntu2,GPL-2.0-only,Scout SPDX
+gpu,humanity-icon-theme,0.6.16,NOASSERTION,Scout SPDX
+gpu,i965-va-driver,2.4.1+dfsg1-1ubuntu0.2,Apache-2.0 OR EPL-1.0 OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,icu,74.2-1ubuntu3.3,GPL-3.0-only OR MIT,Scout SPDX
+gpu,init-system-helpers,1.66ubuntu1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,intel-gmmlib,22.3.17+ds1-1ubuntu1,BSD-3-Clause,Scout SPDX
+gpu,intel-media-driver,24.1.0+dfsg1-1ubuntu0.2,BSD-3-Clause,Scout SPDX
+gpu,intel-media-va-driver,24.1.0+dfsg1-1ubuntu0.2,BSD-3-Clause,Scout SPDX
+gpu,intel-vaapi-driver,2.4.1+dfsg1-1ubuntu0.2,Apache-2.0 OR EPL-1.0 OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,jackd2,1.9.21~dfsg-3ubuntu3,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,jbigkit,2.1-6.1ubuntu2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,jpeg-xl,0.7.0-10.2ubuntu6.1,NOASSERTION,Scout SPDX
+gpu,json-c,0.17-1build1,NOASSERTION,Scout SPDX
+gpu,keyboxd,2.4.4-2ubuntu17.7,BSD-3-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,keyutils,1.6.3-3build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,kmod,31+20240202-2ubuntu7.2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,krb5,1.20.1-6ubuntu2.13,NOASSERTION,Scout SPDX
+gpu,krb5-locales,1.20.1-6ubuntu2.13,NOASSERTION,Scout SPDX
+gpu,lame,3.100-6build1,BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,lapack,3.12.0-3build1.1,BSD-3-Clause,Scout SPDX
+gpu,lcms2,2.14-2ubuntu0.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR IJG OR MIT,Scout SPDX
+gpu,lerc,4.0.0+ds-4ubuntu2,Apache-2.0,Scout SPDX
+gpu,libaacs,0.11.1-2build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libaacs0,0.11.1-2build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libacl1,2.3.2-1build1.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,Scout SPDX
+gpu,libaom3,3.8.2-2ubuntu0.2,BSD-2-Clause OR BSD-3-Clause OR ISC,Scout SPDX
+gpu,libapparmor1,4.0.1really4.0.1-0ubuntu0.24.04.9,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libapt-pkg6.0t64,2.8.4ubuntu0.1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libargon2-1,0~20190702+dfsg-4build1,Apache-2.0,Scout SPDX
+gpu,libasound2-data,1.2.11-1ubuntu0.6,LGPL-2.1-only,Scout SPDX
+gpu,libasound2t64,1.2.11-1ubuntu0.6,LGPL-2.1-only,Scout SPDX
+gpu,libass,1:0.17.1-2build1,GPL-2.0-only OR GPL-2.0-or-later OR ISC OR NTP OR Unlicense,Scout SPDX
+gpu,libass9,1:0.17.1-2build1,GPL-2.0-only OR GPL-2.0-or-later OR ISC OR NTP OR Unlicense,Scout SPDX
+gpu,libassuan,2.5.6-1build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,libassuan0,2.5.6-1build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,libasyncns,0.8-6build4,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libasyncns0,0.8-6build4,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libatk-bridge2.0-0t64,2.52.0-1build1,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libatk1.0-0t64,2.52.0-1build1,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libatspi2.0-0t64,2.52.0-1build1,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libattr1,1:2.5.2-1ubuntu0.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-or-later OR LGPL-2.1-only,Scout SPDX
+gpu,libaudit-common,1:3.1.2-2.1ubuntu0.1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,Scout SPDX
+gpu,libaudit1,1:3.1.2-2.1ubuntu0.1,GPL-1.0-only OR GPL-2.0-only OR LGPL-2.1-only,Scout SPDX
+gpu,libavahi-client3,0.8-13ubuntu6.3,NOASSERTION,Scout SPDX
+gpu,libavahi-common-data,0.8-13ubuntu6.3,NOASSERTION,Scout SPDX
+gpu,libavahi-common3,0.8-13ubuntu6.3,NOASSERTION,Scout SPDX
+gpu,libavc1394,0.5.4-5build3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libavc1394-0,0.5.4-5build3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libavcodec60,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libavdevice60,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libavfilter9,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libavformat60,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libavutil58,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libbdplus,0.2.0-3build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libbdplus0,0.2.0-3build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libblas3,3.12.0-3build1.1,BSD-3-Clause,Scout SPDX
+gpu,libblkid1,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libbluray,1:1.3.4-1build1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MPL-1.0,Scout SPDX
+gpu,libbluray2,1:1.3.4-1build1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MPL-1.0,Scout SPDX
+gpu,libbrotli1,1.1.0-2ubuntu0.1,MIT,Scout SPDX
+gpu,libbs2b,3.1.0+dfsg-7build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libbs2b0,3.1.0+dfsg-7build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libbsd,0.12.1-1build1.1,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,Scout SPDX
+gpu,libbsd0,0.12.1-1build1.1,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,Scout SPDX
+gpu,libbz2-1.0,1.0.8-5.1ubuntu0.1,GPL-2.0-only,Scout SPDX
+gpu,libc-bin,2.39-0ubuntu8.13,NOASSERTION,Scout SPDX
+gpu,libc6,2.39-0ubuntu8.13,NOASSERTION,Scout SPDX
+gpu,libcaca,0.99.beta20-4ubuntu0.3,GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libcaca0,0.99.beta20-4ubuntu0.3,GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libcairo-gobject2,1.18.0-3build1,NOASSERTION,Scout SPDX
+gpu,libcairo2,1.18.0-3build1,NOASSERTION,Scout SPDX
+gpu,libcap-ng,0.8.4-2build2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libcap-ng0,0.8.4-2build2,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libcap2,1:2.66-5ubuntu2.4,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libcdio,2.1.0-4.1ubuntu1.2,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,Scout SPDX
+gpu,libcdio-cdda2t64,10.2+2.0.1-1.1build2,NOASSERTION,Scout SPDX
+gpu,libcdio-paranoia,10.2+2.0.1-1.1build2,NOASSERTION,Scout SPDX
+gpu,libcdio-paranoia2t64,10.2+2.0.1-1.1build2,NOASSERTION,Scout SPDX
+gpu,libcdio19t64,2.1.0-4.1ubuntu1.2,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only,Scout SPDX
+gpu,libchromaprint1,1.5.1-5,BSD-3-Clause OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libcjson1,1.7.17-1,Apache-2.0 OR MIT,Scout SPDX
+gpu,libcodec2-1.2,1.2.0-2build1,LGPL-2.1-only,Scout SPDX
+gpu,libcolord2,1.4.7-1build2,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-or-later,Scout SPDX
+gpu,libcom-err2,1.47.0-2.4~exp1ubuntu4.1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,Scout SPDX
+gpu,libcrypt1,1:4.4.36-4build1,NOASSERTION,Scout SPDX
+gpu,libcryptsetup12,2:2.7.0-1ubuntu4.2,Apache-2.0 OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libcublas,12.8.4.1-1,NOASSERTION,Scout SPDX
+gpu,libcublas-12-8,12.8.4.1-1,NOASSERTION,Scout SPDX
+gpu,libcufft,11.3.3.83-1,NOASSERTION,Scout SPDX
+gpu,libcufft-12-8,11.3.3.83-1,NOASSERTION,Scout SPDX
+gpu,libcufile,1.13.1.3-1,NOASSERTION,Scout SPDX
+gpu,libcufile-12-8,1.13.1.3-1,NOASSERTION,Scout SPDX
+gpu,libcups2t64,2.4.7-1.2ubuntu7.17,Apache-2.0 OR BSD-2-Clause OR FSFUL OR Zlib,Scout SPDX
+gpu,libcurand,10.3.9.90-1,NOASSERTION,Scout SPDX
+gpu,libcurand-12-8,10.3.9.90-1,NOASSERTION,Scout SPDX
+gpu,libcurl4t64,8.5.0-2ubuntu10.17,BSD-3-Clause OR BSD-4-Clause-UC OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR OLDAP-2.8 OR X11 OR curl,Scout SPDX
+gpu,libcusolver,11.7.3.90-1,NOASSERTION,Scout SPDX
+gpu,libcusolver-12-8,11.7.3.90-1,NOASSERTION,Scout SPDX
+gpu,libcusparse,12.5.8.93-1,NOASSERTION,Scout SPDX
+gpu,libcusparse-12-8,12.5.8.93-1,NOASSERTION,Scout SPDX
+gpu,libdatrie,0.2.13-3build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libdatrie1,0.2.13-3build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libdav1d7,1.4.1-1build1,BSD-2-Clause OR ISC,Scout SPDX
+gpu,libdb5.3t64,5.3.28+dfsg2-7,BSD-3-Clause OR GPL-3.0-only OR MS-PL OR Sleepycat OR X11 OR Zlib,Scout SPDX
+gpu,libdbus-1-3,1.14.10-4ubuntu4.2,AFL-2.1 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libdc1394,2.2.6-4build1,NOASSERTION,Scout SPDX
+gpu,libdc1394-25,2.2.6-4build1,NOASSERTION,Scout SPDX
+gpu,libdconf1,0.40.0-4ubuntu0.1,GPL-3.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libdebconfclient0,0.271ubuntu3,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libdecor-0,0.2.2-1build2,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libdecor-0-0,0.2.2-1build2,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libdecor-0-plugin-1-gtk,0.2.2-1build2,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libdeflate,1.19-1build1.1,NOASSERTION,Scout SPDX
+gpu,libdeflate0,1.19-1build1.1,NOASSERTION,Scout SPDX
+gpu,libdevmapper1.02.1,2:1.02.185-3ubuntu3.2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,Scout SPDX
+gpu,libdrm,2.4.125-1ubuntu0.1~24.04.2,NOASSERTION,Scout SPDX
+gpu,libdrm-amdgpu1,2.4.125-1ubuntu0.1~24.04.2,NOASSERTION,Scout SPDX
+gpu,libdrm-common,2.4.125-1ubuntu0.1~24.04.2,NOASSERTION,Scout SPDX
+gpu,libdrm-intel1,2.4.125-1ubuntu0.1~24.04.2,NOASSERTION,Scout SPDX
+gpu,libdrm2,2.4.125-1ubuntu0.1~24.04.2,NOASSERTION,Scout SPDX
+gpu,libedit,3.1-20230828-1build1,BSD-3-Clause,Scout SPDX
+gpu,libedit2,3.1-20230828-1build1,BSD-3-Clause,Scout SPDX
+gpu,libelf1t64,0.190-1.1ubuntu0.2,BSD-2-Clause OR GFDL-1.3-only OR GPL-2.0-only OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,libepoxy,1.5.10-1build1,NOASSERTION,Scout SPDX
+gpu,libepoxy0,1.5.10-1build1,NOASSERTION,Scout SPDX
+gpu,libexpat1,2.6.1-2ubuntu0.9,MIT,Scout SPDX
+gpu,libext2fs2t64,1.47.0-2.4~exp1ubuntu4.1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,Scout SPDX
+gpu,libfdisk1,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libffi,3.4.6-1build1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,Scout SPDX
+gpu,libffi8,3.4.6-1build1,GPL-2.0-or-later OR GPL-3.0-or-later OR MPL-1.1 OR X11,Scout SPDX
+gpu,libfftw3-double3,3.3.10-1ubuntu3,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libflac12t64,1.4.3+ds-2.1ubuntu2,BSD-3-Clause OR GFDL-1.1-or-later OR GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libflite1,2.2-6build3,NOASSERTION,Scout SPDX
+gpu,libfontconfig1,2.15.0-1.1ubuntu2,HPND-sell-variant,Scout SPDX
+gpu,libfreetype6,2.13.2+dfsg-1ubuntu0.2,BSD-3-Clause OR BSL-1.0 OR FSFAP OR FTL OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-Modern-Variant OR Zlib,Scout SPDX
+gpu,libfribidi0,1.0.13-3build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libgbm1,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,libgcc-s1,14.2.0-4ubuntu2~24.04.2,NOASSERTION,Scout SPDX
+gpu,libgcrypt20,1.10.3-2ubuntu0.2,NOASSERTION,Scout SPDX
+gpu,libgdk-pixbuf-2.0-0,2.42.10+dfsg-3ubuntu3.4,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libgdk-pixbuf2.0-bin,2.42.10+dfsg-3ubuntu3.4,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libgdk-pixbuf2.0-common,2.42.10+dfsg-3ubuntu3.4,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libgfortran5,14.2.0-4ubuntu2~24.04.2,NOASSERTION,Scout SPDX
+gpu,libgirepository-1.0-1,1.80.1-1,AFL-2.0 OR Apache-2.0 OR BSD-2-Clause OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFAP OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,libgl1,1.7.0-1build1,Apache-2.0 OR BSD-1-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libgl1-mesa-dri,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,libglib2.0-0t64,2.80.0-6ubuntu3.10,AFL-2.0 OR Apache-2.0 OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,libglib2.0-data,2.80.0-6ubuntu3.10,AFL-2.0 OR Apache-2.0 OR CC-BY-SA-3.0 OR CC0-1.0 OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MPL-1.1 OR Unicode-DFS-2016 OR bzip2-1.0.6,Scout SPDX
+gpu,libglvnd,1.7.0-1build1,Apache-2.0 OR BSD-1-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libglvnd0,1.7.0-1build1,Apache-2.0 OR BSD-1-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libglx-mesa0,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,libglx0,1.7.0-1build1,Apache-2.0 OR BSD-1-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libgme0,0.6.3-7build1,LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,Scout SPDX
+gpu,libgmp10,2:6.3.0+dfsg-2ubuntu6.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,libgnutls30t64,3.8.3-1.1ubuntu3.6,NOASSERTION,Scout SPDX
+gpu,libgomp1,14.2.0-4ubuntu2~24.04.2,NOASSERTION,Scout SPDX
+gpu,libgpg-error,1.47-3build2.1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libgpg-error0,1.47-3build2.1,BSD-3-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libgraphite2-3,1.3.14-2ubuntu0.24.04.1,GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MPL-1.1,Scout SPDX
+gpu,libgsm,1.0.22-1build1,TU-Berlin-2.0,Scout SPDX
+gpu,libgsm1,1.0.22-1build1,TU-Berlin-2.0,Scout SPDX
+gpu,libgssapi-krb5-2,1.20.1-6ubuntu2.13,NOASSERTION,Scout SPDX
+gpu,libgtk-3-0t64,3.24.41-4ubuntu1.3,Apache-2.0 OR CC-BY-SA-4.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR SWL OR ZPL-2.1,Scout SPDX
+gpu,libgtk-3-bin,3.24.41-4ubuntu1.3,Apache-2.0 OR CC-BY-SA-4.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR SWL OR ZPL-2.1,Scout SPDX
+gpu,libgtk-3-common,3.24.41-4ubuntu1.3,Apache-2.0 OR CC-BY-SA-4.0 OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR SWL OR ZPL-2.1,Scout SPDX
+gpu,libharfbuzz0b,8.3.0-2ubuntu0.1,Apache-2.0 OR CC0-1.0 OR FSFAP OR FSFUL OR FSFULLR OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT OR OFL-1.1,Scout SPDX
+gpu,libhogweed6t64,3.9.1-2.2build1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,Scout SPDX
+gpu,libhwy1t64,1.0.7-8.1build1,Apache-2.0,Scout SPDX
+gpu,libicu74,74.2-1ubuntu3.3,GPL-3.0-only OR MIT,Scout SPDX
+gpu,libidn2,2.3.7-2build1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,libidn2-0,2.3.7-2build1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,libiec61883,1.2.0-6build1,NOASSERTION,Scout SPDX
+gpu,libiec61883-0,1.2.0-6build1,NOASSERTION,Scout SPDX
+gpu,libigdgmm12,22.3.17+ds1-1ubuntu1,BSD-3-Clause,Scout SPDX
+gpu,libjack-jackd2-0,1.9.21~dfsg-3ubuntu3,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libjbig0,2.1-6.1ubuntu2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libjpeg-turbo,2.1.5-2ubuntu2,BSD-3-Clause OR NTP OR Zlib,Scout SPDX
+gpu,libjpeg-turbo8,2.1.5-2ubuntu2,BSD-3-Clause OR NTP OR Zlib,Scout SPDX
+gpu,libjpeg8,8c-2ubuntu11,NOASSERTION,Scout SPDX
+gpu,libjpeg8-empty,8c-2ubuntu11,NOASSERTION,Scout SPDX
+gpu,libjson-c5,0.17-1build1,NOASSERTION,Scout SPDX
+gpu,libjxl0.7,0.7.0-10.2ubuntu6.1,NOASSERTION,Scout SPDX
+gpu,libk5crypto3,1.20.1-6ubuntu2.13,NOASSERTION,Scout SPDX
+gpu,libkeyutils1,1.6.3-3build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libkmod2,31+20240202-2ubuntu7.2,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libkrb5-3,1.20.1-6ubuntu2.13,NOASSERTION,Scout SPDX
+gpu,libkrb5support0,1.20.1-6ubuntu2.13,NOASSERTION,Scout SPDX
+gpu,libksba,1.6.6-1build1,NOASSERTION,Scout SPDX
+gpu,libksba8,1.6.6-1build1,NOASSERTION,Scout SPDX
+gpu,liblapack3,3.12.0-3build1.1,BSD-3-Clause,Scout SPDX
+gpu,liblcms2-2,2.14-2ubuntu0.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR IJG OR MIT,Scout SPDX
+gpu,libldap2,2.6.10+dfsg-0ubuntu0.24.04.1,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,liblerc4,4.0.0+ds-4ubuntu2,Apache-2.0,Scout SPDX
+gpu,liblilv-0-0,0.24.22-1build1,0BSD OR ISC,Scout SPDX
+gpu,libllvm20,1:20.1.2-0ubuntu1~24.04.3,Apache-2.0 OR BSD-3-Clause OR MIT,Scout SPDX
+gpu,liblz4-1,1.9.4-1build1.1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,liblzma5,5.6.1+really5.4.5-1ubuntu0.4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libmbedcrypto7t64,2.28.8-1,Apache-2.0 OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libmd,1.1.0-2build1.1,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,Scout SPDX
+gpu,libmd0,1.1.0-2build1.1,BSD-2-Clause OR BSD-3-Clause OR Beerware OR ISC,Scout SPDX
+gpu,libmount1,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libmp3lame0,3.100-6build1,BSD-3-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libmpg123-0t64,1.32.5-1ubuntu1.1,LGPL-2.1-only,Scout SPDX
+gpu,libmysofa,1.3.2+dfsg-2ubuntu2,BSD-3-Clause OR CC-BY-4.0 OR CC-BY-SA-3.0,Scout SPDX
+gpu,libmysofa1,1.3.2+dfsg-2ubuntu2,BSD-3-Clause OR CC-BY-4.0 OR CC-BY-SA-3.0,Scout SPDX
+gpu,libnccl2,2.25.1-1+cuda12.8,BSD-3-Clause,Scout SPDX
+gpu,libncursesw6,6.4+20240113-1ubuntu2.2,BSD-3-Clause OR X11,Scout SPDX
+gpu,libnettle8t64,3.9.1-2.2build1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,Scout SPDX
+gpu,libnghttp2-14,1.59.0-1ubuntu0.5,BSD-2-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libnorm1t64,1.5.9+dfsg-3.1build1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC,Scout SPDX
+gpu,libnpp,12.3.3.100-1,NOASSERTION,Scout SPDX
+gpu,libnpp-12-8,12.3.3.100-1,NOASSERTION,Scout SPDX
+gpu,libnpth0t64,1.6-3.1build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libnss-systemd,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libnuma1,2.0.18-1ubuntu0.24.04.1,NOASSERTION,Scout SPDX
+gpu,libnvfatbin,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,libnvfatbin-12-8,12.8.90-1,NOASSERTION,Scout SPDX
+gpu,libnvjitlink,12.8.93-1,NOASSERTION,Scout SPDX
+gpu,libnvjitlink-12-8,12.8.93-1,NOASSERTION,Scout SPDX
+gpu,libnvjpeg,12.3.5.92-1,NOASSERTION,Scout SPDX
+gpu,libnvjpeg-12-8,12.3.5.92-1,NOASSERTION,Scout SPDX
+gpu,libogg,1.3.5-3build1,BSD-3-Clause,Scout SPDX
+gpu,libogg0,1.3.5-3build1,BSD-3-Clause,Scout SPDX
+gpu,libopenal-data,1:1.23.1-4build1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-or-later,Scout SPDX
+gpu,libopenal1,1:1.23.1-4build1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-or-later,Scout SPDX
+gpu,libopenjp2-7,2.5.0-2ubuntu0.6,Libpng OR MIT OR Zlib OR libtiff,Scout SPDX
+gpu,libopenmpt,0.7.3-1.1build3,BSD-3-Clause OR BSL-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR X11,Scout SPDX
+gpu,libopenmpt0t64,0.7.3-1.1build3,BSD-3-Clause OR BSL-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR X11,Scout SPDX
+gpu,libopus0,1.4-1build1,BSD-2-Clause OR BSD-3-Clause,Scout SPDX
+gpu,libp11-kit0,0.25.3-4ubuntu2.2,Apache-2.0 OR BSD-3-Clause OR FSFAP OR FSFULLR OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR X11,Scout SPDX
+gpu,libpam-modules,1.5.3-5ubuntu5.7,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libpam-modules-bin,1.5.3-5ubuntu5.7,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libpam-runtime,1.5.3-5ubuntu5.7,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libpam-systemd,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libpam0g,1.5.3-5ubuntu5.7,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libpango-1.0-0,1.52.1+ds-1ubuntu0.24.04.1,Apache-2.0 OR Bitstream-Vera OR ICU OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR OFL-1.1 OR TCL,Scout SPDX
+gpu,libpangocairo-1.0-0,1.52.1+ds-1ubuntu0.24.04.1,Apache-2.0 OR Bitstream-Vera OR ICU OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR OFL-1.1 OR TCL,Scout SPDX
+gpu,libpangoft2-1.0-0,1.52.1+ds-1ubuntu0.24.04.1,Apache-2.0 OR Bitstream-Vera OR ICU OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR OFL-1.1 OR TCL,Scout SPDX
+gpu,libpciaccess,0.17-3ubuntu0.24.04.3,NOASSERTION,Scout SPDX
+gpu,libpciaccess0,0.17-3ubuntu0.24.04.3,NOASSERTION,Scout SPDX
+gpu,libpcre2-8-0,10.42-4ubuntu2.2,BSD-2-Clause OR BSD-3-Clause OR X11,Scout SPDX
+gpu,libpgm,5.3.128~dfsg-2.1build1,BSD-3-Clause OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only,Scout SPDX
+gpu,libpgm-5.3-0t64,5.3.128~dfsg-2.1build1,BSD-3-Clause OR ISC OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only,Scout SPDX
+gpu,libpixman-1-0,0.42.2-1build1,NOASSERTION,Scout SPDX
+gpu,libplacebo,6.338.2-2build1,LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libplacebo338,6.338.2-2build1,LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libpng1.6,1.6.43-5ubuntu0.7,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Libpng,Scout SPDX
+gpu,libpng16-16t64,1.6.43-5ubuntu0.7,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Libpng,Scout SPDX
+gpu,libpocketsphinx3,0.8.0+real5prealpha+1-15ubuntu5,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libpostproc57,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libproc2-0,2:4.0.4-4ubuntu3.3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libpsl,0.21.2-1.1build1,MIT,Scout SPDX
+gpu,libpsl5t64,0.21.2-1.1build1,MIT,Scout SPDX
+gpu,libpulse0,1:16.1+dfsg1-2ubuntu10.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libpython3-stdlib,3.12.3-0ubuntu2.1,NOASSERTION,Scout SPDX
+gpu,libpython3.12-minimal,3.12.3-1ubuntu0.19,NOASSERTION,Scout SPDX
+gpu,libpython3.12-stdlib,3.12.3-1ubuntu0.19,NOASSERTION,Scout SPDX
+gpu,librabbitmq,0.11.0-1ubuntu0.2,NOASSERTION,Scout SPDX
+gpu,librabbitmq4,0.11.0-1ubuntu0.2,NOASSERTION,Scout SPDX
+gpu,librav1e0,0.7.1-2,BSD-2-Clause OR ISC,Scout SPDX
+gpu,libraw1394,2.1.2-2build3,NOASSERTION,Scout SPDX
+gpu,libraw1394-11,2.1.2-2build3,NOASSERTION,Scout SPDX
+gpu,libreadline8t64,8.2-4build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,librist,0.2.10+dfsg-2,BSD-1-Clause OR BSD-2-Clause OR ISC,Scout SPDX
+gpu,librist4,0.2.10+dfsg-2,BSD-1-Clause OR BSD-2-Clause OR ISC,Scout SPDX
+gpu,librsvg,2.58.0+dfsg-1ubuntu0.1,0BSD OR Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR FSFAP OR LGPL-2.0-only OR LGPL-2.0-or-later OR MPL-2.0 OR OFL-1.1 OR Unlicense OR Zlib,Scout SPDX
+gpu,librsvg2-2,2.58.0+dfsg-1ubuntu0.1,0BSD OR Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR FSFAP OR LGPL-2.0-only OR LGPL-2.0-or-later OR MPL-2.0 OR OFL-1.1 OR Unlicense OR Zlib,Scout SPDX
+gpu,librsvg2-common,2.58.0+dfsg-1ubuntu0.1,0BSD OR Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR FSFAP OR LGPL-2.0-only OR LGPL-2.0-or-later OR MPL-2.0 OR OFL-1.1 OR Unlicense OR Zlib,Scout SPDX
+gpu,librtmp1,2.4+20151223.gitfa8646d.1-2build7,NOASSERTION,Scout SPDX
+gpu,librubberband2,3.3.0+dfsg-2build1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Zlib,Scout SPDX
+gpu,libsamplerate,0.2.2-4build1,BSD-2-Clause OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libsamplerate0,0.2.2-4build1,BSD-2-Clause OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libsasl2-2,2.1.28+dfsg1-5ubuntu3.2,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD,Scout SPDX
+gpu,libsasl2-modules-db,2.1.28+dfsg1-5ubuntu3.2,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Attribution OR BSD-4-Clause-UC OR FSFULLR OR GPL-3.0-only OR GPL-3.0-or-later OR MIT-CMU OR RSA-MD,Scout SPDX
+gpu,libsdl2,2.30.0+dfsg-1ubuntu3.1,Apache-2.0 OR BSD-3-Clause OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT-open-group OR SunPro,Scout SPDX
+gpu,libsdl2-2.0-0,2.30.0+dfsg-1ubuntu3.1,Apache-2.0 OR BSD-3-Clause OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT-open-group OR SunPro,Scout SPDX
+gpu,libseccomp,2.5.5-1ubuntu3.1,LGPL-2.1-only,Scout SPDX
+gpu,libseccomp2,2.5.5-1ubuntu3.1,LGPL-2.1-only,Scout SPDX
+gpu,libselinux,3.5-2ubuntu2.1,GPL-2.0-only,Scout SPDX
+gpu,libselinux1,3.5-2ubuntu2.1,GPL-2.0-only,Scout SPDX
+gpu,libsemanage,3.5-1build5,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libsemanage-common,3.5-1build5,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libsemanage2,3.5-1build5,GPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libsensors-config,1:3.6.0-9build1,NOASSERTION,Scout SPDX
+gpu,libsensors5,1:3.6.0-9build1,NOASSERTION,Scout SPDX
+gpu,libsepol,3.5-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libsepol2,3.5-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libserd-0-0,0.32.2-1,0BSD OR BSD-3-Clause OR ISC,Scout SPDX
+gpu,libsharpyuv0,1.3.2-0.4build3,Apache-2.0 OR BSD-3-Clause,Scout SPDX
+gpu,libshine3,3.1.1-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only,Scout SPDX
+gpu,libslang2,2.3.3-3ubuntu0.1,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libsmartcols1,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libsnappy1v5,1.1.10-1build1,BSD-3-Clause OR CC-BY-3.0 OR CC-BY-4.0 OR MIT,Scout SPDX
+gpu,libsndfile,1.2.2-1ubuntu5.24.04.3,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR NTP,Scout SPDX
+gpu,libsndfile1,1.2.2-1ubuntu5.24.04.3,Apache-2.0 OR BSD-2-Clause OR BSD-3-Clause OR FSFAP OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR NTP,Scout SPDX
+gpu,libsndio7.0,1.9.0-0.3build3,ISC,Scout SPDX
+gpu,libsodium,1.0.18-1ubuntu0.24.04.1,BSD-2-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR MIT,Scout SPDX
+gpu,libsodium23,1.0.18-1ubuntu0.24.04.1,BSD-2-Clause OR CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR MIT,Scout SPDX
+gpu,libsord-0-0,0.16.16-2build1,ISC,Scout SPDX
+gpu,libsoxr,0.1.3-4build3,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libsoxr0,0.1.3-4build3,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libspeex1,1.2.1-2ubuntu2.24.04.2,BSD-3-Clause OR GFDL-1.1-or-later OR GFDL-1.2-only OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libsphinxbase3t64,0.8+5prealpha+1-17build2,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libsqlite3-0,3.45.1-1ubuntu2.12,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libsratom-0-0,0.6.16-1build1,ISC,Scout SPDX
+gpu,libsrt1.5-gnutls,1.5.3-1build2,BSD-3-Clause OR LGPL-2.1-only OR LGPL-2.1-or-later OR MPL-2.0 OR Unlicense OR Zlib,Scout SPDX
+gpu,libss2,1.47.0-2.4~exp1ubuntu4.1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,Scout SPDX
+gpu,libssh,0.10.6-2ubuntu0.6,BSD-2-Clause OR BSD-3-Clause OR LGPL-2.1-only,Scout SPDX
+gpu,libssh-4,0.10.6-2ubuntu0.6,BSD-2-Clause OR BSD-3-Clause OR LGPL-2.1-only,Scout SPDX
+gpu,libssh-gcrypt-4,0.10.6-2ubuntu0.6,BSD-2-Clause OR BSD-3-Clause OR LGPL-2.1-only,Scout SPDX
+gpu,libssl3t64,3.0.13-0ubuntu3.18,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,Scout SPDX
+gpu,libstdc++6,14.2.0-4ubuntu2~24.04.2,NOASSERTION,Scout SPDX
+gpu,libsvtav1enc1d1,1.7.0+dfsg-2build1,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Clear OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libswresample4,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libswscale7,7:6.1.1-3ubuntu5,BSD-1-Clause OR BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR IJG OR ISC OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR Zlib,Scout SPDX
+gpu,libsystemd-shared,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libsystemd0,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libtasn1-6,4.19.0-3ubuntu0.24.04.2,NOASSERTION,Scout SPDX
+gpu,libthai,0.1.29-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libthai-data,0.1.29-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libthai0,0.1.29-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libtheora,1.1.1+dfsg.1-16.1build3,BSD-3-Clause,Scout SPDX
+gpu,libtheora0,1.1.1+dfsg.1-16.1build3,BSD-3-Clause,Scout SPDX
+gpu,libtiff6,4.5.1+git230720-4ubuntu2.7,NOASSERTION,Scout SPDX
+gpu,libtinfo6,6.4+20240113-1ubuntu2.2,BSD-3-Clause OR X11,Scout SPDX
+gpu,libtwolame0,0.4.0-2build3,LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libudev1,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libudfread,1.1.2-1build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libudfread0,1.1.2-1build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libunibreak,5.1-2build1,Zlib,Scout SPDX
+gpu,libunibreak5,5.1-2build1,Zlib,Scout SPDX
+gpu,libunistring,1.1-2build1.1,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,Scout SPDX
+gpu,libunistring5,1.1-2build1.1,GFDL-1.2-only OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,Scout SPDX
+gpu,libusb-1.0,2:1.0.27-1,NOASSERTION,Scout SPDX
+gpu,libusb-1.0-0,2:1.0.27-1,NOASSERTION,Scout SPDX
+gpu,libuuid1,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,libva,2.20.0-2ubuntu0.2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libva-drm2,2.20.0-2ubuntu0.2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libva-x11-2,2.20.0-2ubuntu0.2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libva2,2.20.0-2ubuntu0.2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libvdpau,1.5-2build1,NOASSERTION,Scout SPDX
+gpu,libvdpau1,1.5-2build1,NOASSERTION,Scout SPDX
+gpu,libvidstab,1.1.0-2build1,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libvidstab1.1,1.1.0-2build1,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libvorbis,1.3.7-1build3,BSD-3-Clause,Scout SPDX
+gpu,libvorbis0a,1.3.7-1build3,BSD-3-Clause,Scout SPDX
+gpu,libvorbisenc2,1.3.7-1build3,BSD-3-Clause,Scout SPDX
+gpu,libvorbisfile3,1.3.7-1build3,BSD-3-Clause,Scout SPDX
+gpu,libvpl2,2023.3.0-1build1,Apache-2.0 OR BSD-3-Clause OR MIT,Scout SPDX
+gpu,libvpx,1.14.0-1ubuntu2.3,BSD-3-Clause OR ISC,Scout SPDX
+gpu,libvpx9,1.14.0-1ubuntu2.3,BSD-3-Clause OR ISC,Scout SPDX
+gpu,libvulkan1,1.3.275.0-1build1,Apache-2.0 OR MIT,Scout SPDX
+gpu,libwayland-client0,1.22.0-2.1build1,NOASSERTION,Scout SPDX
+gpu,libwayland-cursor0,1.22.0-2.1build1,NOASSERTION,Scout SPDX
+gpu,libwayland-egl1,1.22.0-2.1build1,NOASSERTION,Scout SPDX
+gpu,libwebp,1.3.2-0.4build3,Apache-2.0 OR BSD-3-Clause,Scout SPDX
+gpu,libwebp7,1.3.2-0.4build3,Apache-2.0 OR BSD-3-Clause,Scout SPDX
+gpu,libwebpmux3,1.3.2-0.4build3,Apache-2.0 OR BSD-3-Clause,Scout SPDX
+gpu,libx11,2:1.8.7-1ubuntu0.1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,Scout SPDX
+gpu,libx11-6,2:1.8.7-1ubuntu0.1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,Scout SPDX
+gpu,libx11-data,2:1.8.7-1ubuntu0.1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,Scout SPDX
+gpu,libx11-xcb1,2:1.8.7-1ubuntu0.1,BSD-1-Clause OR HPND OR HPND-sell-variant OR MIT,Scout SPDX
+gpu,libx264-164,2:0.164.3108+git31e19f9-1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.1-or-later,Scout SPDX
+gpu,libx265-199,3.5-2build1,GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,libxau,1:1.0.9-1build6,NOASSERTION,Scout SPDX
+gpu,libxau6,1:1.0.9-1build6,NOASSERTION,Scout SPDX
+gpu,libxcb,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-dri3-0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-glx0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-present0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-randr0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-render0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-shape0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-shm0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-sync1,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb-xfixes0,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcb1,1.15-1ubuntu2,NOASSERTION,Scout SPDX
+gpu,libxcomposite,1:0.4.5-1build3,HPND-sell-variant OR MIT,Scout SPDX
+gpu,libxcomposite1,1:0.4.5-1build3,HPND-sell-variant OR MIT,Scout SPDX
+gpu,libxcrypt,1:4.4.36-4build1,NOASSERTION,Scout SPDX
+gpu,libxcursor,1:1.2.1-1build1,HPND-sell-variant,Scout SPDX
+gpu,libxcursor1,1:1.2.1-1build1,HPND-sell-variant,Scout SPDX
+gpu,libxdamage,1:1.1.6-1build1,HPND-sell-variant,Scout SPDX
+gpu,libxdamage1,1:1.1.6-1build1,HPND-sell-variant,Scout SPDX
+gpu,libxdmcp,1:1.1.3-0ubuntu6,NOASSERTION,Scout SPDX
+gpu,libxdmcp6,1:1.1.3-0ubuntu6,NOASSERTION,Scout SPDX
+gpu,libxext,2:1.3.4-1build2,NOASSERTION,Scout SPDX
+gpu,libxext6,2:1.3.4-1build2,NOASSERTION,Scout SPDX
+gpu,libxfixes,1:6.0.0-2build1,HPND-sell-variant OR MIT,Scout SPDX
+gpu,libxfixes3,1:6.0.0-2build1,HPND-sell-variant OR MIT,Scout SPDX
+gpu,libxi,2:1.8.1-1ubuntu0.2,NOASSERTION,Scout SPDX
+gpu,libxi6,2:1.8.1-1ubuntu0.2,NOASSERTION,Scout SPDX
+gpu,libxinerama,2:1.1.4-3build1,NOASSERTION,Scout SPDX
+gpu,libxinerama1,2:1.1.4-3build1,NOASSERTION,Scout SPDX
+gpu,libxkbcommon,1.6.0-1build1,NOASSERTION,Scout SPDX
+gpu,libxkbcommon0,1.6.0-1build1,NOASSERTION,Scout SPDX
+gpu,libxml2,2.9.14+dfsg-1.3ubuntu3.10,ISC,Scout SPDX
+gpu,libxrandr,2:1.5.2-2build1,HPND-sell-variant,Scout SPDX
+gpu,libxrandr2,2:1.5.2-2build1,HPND-sell-variant,Scout SPDX
+gpu,libxrender,1:0.9.10-1.1ubuntu0.1,HPND-sell-variant,Scout SPDX
+gpu,libxrender1,1:0.9.10-1.1ubuntu0.1,HPND-sell-variant,Scout SPDX
+gpu,libxshmfence,1.3-1build5,HPND-sell-variant,Scout SPDX
+gpu,libxshmfence1,1.3-1build5,HPND-sell-variant,Scout SPDX
+gpu,libxss,1:1.2.3-1build3,MIT,Scout SPDX
+gpu,libxss1,1:1.2.3-1build3,MIT,Scout SPDX
+gpu,libxtst,2:1.2.3-1.1ubuntu0.1,NOASSERTION,Scout SPDX
+gpu,libxtst6,2:1.2.3-1.1ubuntu0.1,NOASSERTION,Scout SPDX
+gpu,libxv,2:1.0.11-1.1build1,HPND OR HPND-sell-variant,Scout SPDX
+gpu,libxv1,2:1.0.11-1.1build1,HPND OR HPND-sell-variant,Scout SPDX
+gpu,libxvidcore4,2:1.3.7-1build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,libxxf86vm,1:1.1.4-1build4,MIT,Scout SPDX
+gpu,libxxf86vm1,1:1.1.4-1build4,MIT,Scout SPDX
+gpu,libxxhash0,0.8.2-2build1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,libzimg2,3.0.5+ds1-1build1,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,libzix-0-0,0.4.2-2build1,0BSD OR ISC,Scout SPDX
+gpu,libzmq5,4.3.5-1build2,LGPL-2.0-only OR LGPL-2.0-or-later OR MIT OR MPL-2.0,Scout SPDX
+gpu,libzstd,1.5.5+dfsg2-2ubuntu0.1,BSD-3-Clause OR GPL-2.0-only OR Zlib,Scout SPDX
+gpu,libzstd1,1.5.5+dfsg2-2ubuntu0.1,BSD-3-Clause OR GPL-2.0-only OR Zlib,Scout SPDX
+gpu,libzvbi-common,0.2.42-2,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,Scout SPDX
+gpu,libzvbi0t64,0.2.42-2,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,Scout SPDX
+gpu,lilv,0.24.22-1build1,0BSD OR ISC,Scout SPDX
+gpu,llama.cpp,digest in Inference.Dockerfile,MIT,upstream
+gpu,llvm-toolchain-20,1:20.1.2-0ubuntu1~24.04.3,Apache-2.0 OR BSD-3-Clause OR MIT,Scout SPDX
+gpu,lm-sensors,1:3.6.0-9build1,NOASSERTION,Scout SPDX
+gpu,login,1:4.13+dfsg1-4ubuntu3.4,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,logsave,1.47.0-2.4~exp1ubuntu4.1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR Kazlib OR LGPL-2.0-only OR Latex2e,Scout SPDX
+gpu,lvm2,2.03.16-3ubuntu3.2,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.1-only,Scout SPDX
+gpu,lz4,1.9.4-1build1.1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,mawk,1.3.4.20240123-1build1,CC-BY-3.0 OR GPL-2.0-only OR X11,Scout SPDX
+gpu,mbedtls,2.28.8-1,Apache-2.0 OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,media-types,10.1.0,NOASSERTION,Scout SPDX
+gpu,mesa,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,mesa-libgallium,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,mesa-va-drivers,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,mesa-vdpau-drivers,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,mesa-vulkan-drivers,25.2.8-0ubuntu0.24.04.5,Apache-2.0 OR BSD-2-Clause OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR MIT OR Unicode-DFS-2016,Scout SPDX
+gpu,mount,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,mpg123,1.32.5-1ubuntu1.1,LGPL-2.1-only,Scout SPDX
+gpu,nccl,2.25.1-1+cuda12.8,BSD-3-Clause,Scout SPDX
+gpu,ncurses,6.4+20240113-1ubuntu2.2,BSD-3-Clause OR X11,Scout SPDX
+gpu,ncurses-base,6.4+20240113-1ubuntu2.2,BSD-3-Clause OR X11,Scout SPDX
+gpu,ncurses-bin,6.4+20240113-1ubuntu2.2,BSD-3-Clause OR X11,Scout SPDX
+gpu,netbase,6.4,GPL-2.0-only,Scout SPDX
+gpu,nettle,3.9.1-2.2build1.1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-3.0-or-later,Scout SPDX
+gpu,networkd-dispatcher,2.2.4-1,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,nghttp2,1.59.0-1ubuntu0.5,BSD-2-Clause OR GPL-3.0-only OR GPL-3.0-or-later OR MIT,Scout SPDX
+gpu,norm,1.5.9+dfsg-3.1build1,BSD-2-Clause OR BSD-3-Clause OR BSD-4-Clause-UC,Scout SPDX
+gpu,npth,1.6-3.1build1,LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,numactl,2.0.18-1ubuntu0.24.04.1,NOASSERTION,Scout SPDX
+gpu,ocl-icd,2.3.2-1build1,BSD-2-Clause,Scout SPDX
+gpu,ocl-icd-libopencl1,2.3.2-1build1,BSD-2-Clause,Scout SPDX
+gpu,onevpl,2023.3.0-1build1,Apache-2.0 OR BSD-3-Clause OR MIT,Scout SPDX
+gpu,openal-soft,1:1.23.1-4build1,Apache-2.0 OR BSD-3-Clause OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-or-later,Scout SPDX
+gpu,openjpeg2,2.5.0-2ubuntu0.6,Libpng OR MIT OR Zlib OR libtiff,Scout SPDX
+gpu,openldap,2.6.10+dfsg-0ubuntu0.24.04.1,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,openssl,3.0.13-0ubuntu3.18,Apache-2.0 OR GPL-1.0-only OR GPL-1.0-or-later,Scout SPDX
+gpu,opus,1.4-1build1,BSD-2-Clause OR BSD-3-Clause,Scout SPDX
+gpu,p11-kit,0.25.3-4ubuntu2.2,Apache-2.0 OR BSD-3-Clause OR FSFAP OR FSFULLR OR GPL-2.0-or-later OR GPL-3.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later OR X11,Scout SPDX
+gpu,pam,1.5.3-5ubuntu5.7,BSD-3-Clause OR Beerware OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,pango1.0,1.52.1+ds-1ubuntu0.24.04.1,Apache-2.0 OR Bitstream-Vera OR ICU OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR OFL-1.1 OR TCL,Scout SPDX
+gpu,passwd,1:4.13+dfsg1-4ubuntu3.4,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,pcre2,10.42-4ubuntu2.2,BSD-2-Clause OR BSD-3-Clause OR X11,Scout SPDX
+gpu,perl,5.38.2-3.2ubuntu0.9,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR FSFAP OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,Scout SPDX
+gpu,perl-base,5.38.2-3.2ubuntu0.9,Artistic-2.0 OR Artistic-dist OR BSD-3-Clause OR FSFAP OR GPL-1.0-only OR GPL-1.0-or-later OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR Zlib,Scout SPDX
+gpu,pinentry,1.2.1-3ubuntu5,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,Scout SPDX
+gpu,pinentry-curses,1.2.1-3ubuntu5,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR X11,Scout SPDX
+gpu,pixman,0.42.2-1build1,NOASSERTION,Scout SPDX
+gpu,pocketsphinx,0.8.0+real5prealpha+1-15ubuntu5,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,pocketsphinx-en-us,0.8.0+real5prealpha+1-15ubuntu5,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,procps,2:4.0.4-4ubuntu3.3,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,publicsuffix,20231001.0357-0.1,MPL-2.0,Scout SPDX
+gpu,pulseaudio,1:16.1+dfsg1-2ubuntu10.1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,pygobject,3.48.2,NOASSERTION,Scout SPDX
+gpu,pygobject,3.48.2-1,LGPL-2.0-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,python3,3.12.3-0ubuntu2.1,NOASSERTION,Scout SPDX
+gpu,python3-dbus,1.3.2-5build3,AFL-2.1 OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,python3-defaults,3.12.3-0ubuntu2.1,NOASSERTION,Scout SPDX
+gpu,python3-gi,3.48.2-1,LGPL-2.0-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,python3-minimal,3.12.3-0ubuntu2.1,NOASSERTION,Scout SPDX
+gpu,python3.12,3.12.3-1ubuntu0.19,NOASSERTION,Scout SPDX
+gpu,python3.12-minimal,3.12.3-1ubuntu0.19,NOASSERTION,Scout SPDX
+gpu,readline,8.2-4build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,readline-common,8.2-4build1,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,rtmpdump,2.4+20151223.gitfa8646d.1-2build7,NOASSERTION,Scout SPDX
+gpu,rubberband,3.3.0+dfsg-2build1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR Zlib,Scout SPDX
+gpu,rust-rav1e,0.7.1-2,BSD-2-Clause OR ISC,Scout SPDX
+gpu,sed,4.9-2ubuntu0.24.04.1,BSD-4-Clause-UC OR BSL-1.0 OR GFDL-1.3-only OR GPL-3.0-only OR GPL-3.0-or-later OR ISC OR X11,Scout SPDX
+gpu,sensible-utils,0.0.22,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,serd,0.32.2-1,0BSD OR BSD-3-Clause OR ISC,Scout SPDX
+gpu,session-migration,0.3.9build1,NOASSERTION,Scout SPDX
+gpu,shadow,1:4.13+dfsg1-4ubuntu3.4,BSD-3-Clause OR GPL-1.0-only OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,shared-mime-info,2.4-4,NOASSERTION,Scout SPDX
+gpu,shine,3.1.1-2build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only,Scout SPDX
+gpu,slang2,2.3.3-3ubuntu0.1,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,snappy,1.1.10-1build1,BSD-3-Clause OR CC-BY-3.0 OR CC-BY-4.0 OR MIT,Scout SPDX
+gpu,sndio,1.9.0-0.3build3,ISC,Scout SPDX
+gpu,sord,0.16.16-2build1,ISC,Scout SPDX
+gpu,speex,1.2.1-2ubuntu2.24.04.2,BSD-3-Clause OR GFDL-1.1-or-later OR GFDL-1.2-only OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,sphinxbase,0.8+5prealpha+1-17build2,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,sqlite3,3.45.1-1ubuntu2.12,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,sratom,0.6.16-1build1,ISC,Scout SPDX
+gpu,srt,1.5.3-1build2,BSD-3-Clause OR LGPL-2.1-only OR LGPL-2.1-or-later OR MPL-2.0 OR Unlicense OR Zlib,Scout SPDX
+gpu,svt-av1,1.7.0+dfsg-2build1,BSD-2-Clause OR BSD-3-Clause OR BSD-3-Clause-Clear OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,systemd,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,systemd-dev,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,systemd-resolved,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,systemd-sysv,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,systemd-timesyncd,255.4-1ubuntu8.19,CC0-1.0 OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,sysvinit,3.08-6ubuntu3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,sysvinit-utils,3.08-6ubuntu3,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,tar,1.35+dfsg-3ubuntu0.5,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later,Scout SPDX
+gpu,tiff,4.5.1+git230720-4ubuntu2.7,NOASSERTION,Scout SPDX
+gpu,twolame,0.4.0-2build3,LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,tzdata,2026f-0ubuntu0.24.04.1,ICU,Scout SPDX
+gpu,ubuntu-keyring,2023.11.28.1,NOASSERTION,Scout SPDX
+gpu,ubuntu-mono,24.04-0ubuntu1,CC-BY-SA-3.0 OR GPL-3.0-only,Scout SPDX
+gpu,ubuntu-themes,24.04-0ubuntu1,CC-BY-SA-3.0 OR GPL-3.0-only,Scout SPDX
+gpu,unminimize,0.2.1,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,util-linux,2.39.3-9ubuntu6.7,BSD-3-Clause OR BSD-4-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR GPL-3.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR LGPL-3.0-only OR LGPL-3.0-or-later OR MIT,Scout SPDX
+gpu,va-driver-all,2.20.0-2ubuntu0.2,GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,vdpau-driver-all,1.5-2build1,NOASSERTION,Scout SPDX
+gpu,vulkan-loader,1.3.275.0-1build1,Apache-2.0 OR MIT,Scout SPDX
+gpu,wayland,1.22.0-2.1build1,NOASSERTION,Scout SPDX
+gpu,x11-common,1:7.7+23ubuntu3,NOASSERTION,Scout SPDX
+gpu,x264,2:0.164.3108+git31e19f9-1,BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.1-or-later,Scout SPDX
+gpu,x265,3.5-2build1,GPL-2.0-only OR GPL-2.0-or-later OR ISC OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,xdg-user-dirs,0.18-1build1,NOASSERTION,Scout SPDX
+gpu,xkb-data,2.41-2ubuntu1.1,NOASSERTION,Scout SPDX
+gpu,xkeyboard-config,2.41-2ubuntu1.1,NOASSERTION,Scout SPDX
+gpu,xorg,1:7.7+23ubuntu3,NOASSERTION,Scout SPDX
+gpu,xvidcore,2:1.3.7-1build1,GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later,Scout SPDX
+gpu,xxhash,0.8.2-2build1,BSD-2-Clause OR GPL-2.0-only OR GPL-2.0-or-later,Scout SPDX
+gpu,xz-utils,5.6.1+really5.4.5-1ubuntu0.4,GPL-2.0-only OR GPL-2.0-or-later OR GPL-3.0-only OR LGPL-2.0-only OR LGPL-2.1-only OR LGPL-2.1-or-later,Scout SPDX
+gpu,zeromq3,4.3.5-1build2,LGPL-2.0-only OR LGPL-2.0-or-later OR MIT OR MPL-2.0,Scout SPDX
+gpu,zimg,3.0.5+ds1-1build1,GPL-3.0-only OR GPL-3.0-or-later,Scout SPDX
+gpu,zix,0.4.2-2build1,0BSD OR ISC,Scout SPDX
+gpu,zlib,1:1.3.dfsg-3.1ubuntu2.3,Zlib,Scout SPDX
+gpu,zlib1g,1:1.3.dfsg-3.1ubuntu2.3,Zlib,Scout SPDX
+gpu,zvbi,0.2.42-2,BSD-2-Clause OR BSD-3-Clause OR GPL-2.0-only OR GPL-2.0-or-later OR LGPL-2.0-only OR LGPL-2.0-or-later OR LGPL-2.1-only OR LGPL-2.1-or-later OR MIT,Scout SPDX

@@ -1,0 +1,41 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+enableStaticServing = false
+fileWatcherType = "none"
+
+[browser]
+serverAddress = "127.0.0.1"
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#45DFF0"
+backgroundColor = "#080F20"
+secondaryBackgroundColor = "#11213A"
+textColor = "#E8F1FF"
+borderColor = "#283D58"
+showWidgetBorder = true
+baseRadius = "medium"
+paddingTop = "1.5rem"
+metricValueFontSize = "1.85rem"
+headingFontSizes = ["2.15rem", "1.65rem", "1.25rem"]
+showSidebarBorder = true
+font = "sans-serif"
+redColor = "#FF647E"
+orangeColor = "#FF9957"
+yellowColor = "#F5D56B"
+blueColor = "#69BBFF"
+grayColor = "#ABC1DC"
+grayTextColor = "#BCD0EB"
+
+[theme.sidebar]
+backgroundColor = "#0C192D"
+secondaryBackgroundColor = "#172B45"

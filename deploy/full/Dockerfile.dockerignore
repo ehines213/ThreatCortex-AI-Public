@@ -1,0 +1,9 @@
+**
+!src/threatcortex/**/*.py
+!src/threatcortex/assessment/enterprise.json
+!alembic.ini
+!migrations/env.py
+!migrations/versions/*.py
+!.streamlit/config.toml
+!deploy/full/requirements.lock
+!deploy/full/wheels/*.whl

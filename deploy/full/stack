@@ -1,0 +1,26 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/../.."
+export TC_UID="$(id -u)" TC_GID="$(id -g)"
+[ "$TC_UID" -ne 0 ] || { echo 'Use a non-root operator' >&2; exit 1; }
+export TC_SECRET_DIR="${TC_SECRET_DIR:-$PWD/secrets/full}"
+project="${TC_PROJECT:-threatcortex-full}"
+case "$project" in threatcortex-full|tc_full_*) ;; *) echo 'Choose tc_full_<name>' >&2; exit 1 ;; esac
+base=deploy/full/compose.yaml
+case "${TC_MODE:-cpu}" in
+    cpu) set -- -f "$base" "$@" ;;
+    test) set -- -f "$base" -f deploy/full/test.yaml "$@" ;;
+    gpu)
+        case "${1:-}" in
+            up|start|restart|run|create)
+                digest=${TC_MODEL_SHA256:?Supply a trusted model SHA-256}
+                case "$digest" in *[!a-f0-9]*) exit 1 ;; esac
+                [ "${#digest}" -eq 64 ]
+                printf '%s  %s\n' "$digest" models/Qwen3-4B-Q4_K_M.gguf | sha256sum --check --status ||
+                    { echo "Model verification failed" >&2; exit 1; }
+                ;;
+        esac
+        set -- -f "$base" -f deploy/full/gpu.yaml --profile gpu "$@" ;;
+    *) exit 1 ;;
+esac
+exec docker compose --env-file /dev/null -p "$project" "$@"

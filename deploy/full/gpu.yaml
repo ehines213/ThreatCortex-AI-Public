@@ -1,0 +1,98 @@
+# Opt-in overlay. The server shares only the gateway network namespace.
+services:
+  worker:
+    environment:
+      AI_ENABLED: "${TC_SCHEDULE_AI:-false}"
+      WORKER_AI_ENABLED: "${TC_SCHEDULE_AI:-false}"
+      AI_MODEL: Qwen3-4B-Q4_K_M
+      AI_JSON_SCHEMA: "true"
+    depends_on:
+      inference: {condition: service_healthy}
+      gateway: {condition: service_healthy}
+    networks:
+      inference_private: {}
+    secrets: [inference_key]
+
+  gateway:
+    profiles: [gpu]
+    image: ${COMPOSE_PROJECT_NAME}-gateway:locked
+    pull_policy: never
+    build: {context: ., dockerfile: Gateway.Dockerfile, network: none}
+    user: "${TC_UID}:${TC_GID}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: {driver: "none"}
+    cpus: 0.5
+    mem_limit: 128m
+    pids_limit: 32
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=16m,mode=1777
+    networks: [inference_private]
+    entrypoint: ["/bin/sh", "/etc/nginx/start-gateway.sh"]
+    secrets:
+      - source: inference_key
+        target: ai_api_key
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ../ai/start-gateway.sh:/etc/nginx/start-gateway.sh:ro
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-T", "3", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 15s
+      start_period: 180s
+      timeout: 5s
+      retries: 5
+
+  inference:
+    profiles: [gpu]
+    image: ${COMPOSE_PROJECT_NAME}-inference:locked
+    pull_policy: never
+    build: {context: ., dockerfile: Inference.Dockerfile, network: none}
+    user: "${TC_UID}:${TC_GID}"
+    network_mode: service:gateway
+    depends_on:
+      gateway: {condition: service_started}
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    logging: {driver: "none"}
+    cpus: 4
+    mem_limit: 8g
+    pids_limit: 256
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=128m,mode=1777
+    environment:
+      HOME: /tmp
+      CUDA_CACHE_DISABLE: "1"
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    volumes:
+      - type: bind
+        source: ../../models/Qwen3-4B-Q4_K_M.gguf
+        target: /models/Qwen3-4B-Q4_K_M.gguf
+        read_only: true
+        bind:
+          create_host_path: false
+    command: ["--model", "/models/Qwen3-4B-Q4_K_M.gguf", "--alias", "Qwen3-4B-Q4_K_M",
+              "--host", "127.0.0.1", "--port", "8081", "--ctx-size", "4096", "--parallel", "1",
+              "--n-gpu-layers", "all", "--reasoning", "off", "--no-webui", "--no-agent",
+              "--no-ui-mcp-proxy", "--no-slots", "--no-cache-prompt", "--offline",
+              "--cors-origins", "localhost", "--no-cors-credentials", "--log-disable"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "--max-time", "3", "-o", "/dev/null", "http://127.0.0.1:8081/health"]
+      interval: 15s
+      start_period: 180s
+      timeout: 5s
+      retries: 5
+
+networks:
+  inference_private: {internal: true}
+
+secrets:
+  inference_key: {file: "${TC_SECRET_DIR}/inference_key"}
