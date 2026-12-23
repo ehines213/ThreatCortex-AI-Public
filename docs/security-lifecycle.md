@@ -1,6 +1,6 @@
 # Security engineering lifecycle
 
-**Release remains on hold.** The first GitHub-hosted CI run confirmed the functional results and reproduced the local container finding counts. Repository protection settings remain unverified.
+**Release remains on hold.** The [candidate run](#candidate-hosted-verification) passed functional checks and added three application image matches to the historical baseline. Repository protection settings remain unverified.
 
 ## Audit and controls
 
@@ -51,3 +51,23 @@ The first hosted run in the original development repository evaluated commit `c4
 | Aggregate release gate | **Blocked as intended** |
 
 The functional checks passed without granting security release approval. The container totals match the local Phase 11C.1 results. Matching counts alone cannot establish that every advisory was identical. The database scan leaves the documented Alpine libxslt uncertainty open. The release hold remains in effect.
+
+## Candidate hosted verification
+
+GitHub Actions evaluated `ThreatCortex-AI-Public` at `eb0c7c9c545fa404b000750b9333c9a3bd077f88`. All **755 tests passed**.
+
+| Check | Hosted result |
+| --- | --- |
+| Offline regression | 727 passed |
+| Isolated PostgreSQL integration | 28 passed with one warning |
+| CPU deployment | Smoke checks passed. Image findings failed the combined job |
+| Bandit | 51 unchanged findings (36 test harness, nine false positives, six limitations) |
+| Secret detection | Five unchanged matches (one public digest and four fixtures) |
+| Dependency audit | One unchanged Pillow advisory, CVE-2026-137940 |
+| Application image | 215 matches (0 critical, 53 high, 72 medium, 68 low, 22 unknown) |
+| Database image | Zero matches. Alpine libxslt coverage remains uncertain |
+| Aggregate release gate | **Blocked as intended** |
+
+All 212 [previous application matches](image-reconciliation.csv) remained, including 53 high matches across 16 advisory IDs. [CVE-2026-120664](remediation-register.md#openssl-cve-2026-120664) raised the unknown count from 19 to 22. No pending exception was activated.
+
+**Log confidentiality review passed.** Review of all 69 files in the downloaded archive, including combined job and individual step logs, found no exposed credentials or confidential information. Authentication fields were masked. Other runs, retained artifacts and repository settings require separate review before public visibility. This evidence applies only to the tested revision.

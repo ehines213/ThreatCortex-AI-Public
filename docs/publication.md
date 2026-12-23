@@ -1,6 +1,6 @@
 # Operator checklist for the experimental source candidate
 
-**Hold publication pending review.** This candidate has its own root commit on main and no inherited history. Keep the development repository private and separate. The [hosted CI result](security-lifecycle.md#first-github-hosted-ci-run) for development commit `c45227e` is historical. Review [Phase 12B readiness](public-release-readiness.md) and the [release policy](ci.md).
+**Hold publication pending review.** This candidate has its own root commit on main and no inherited history. Keep the development repository private and separate. The [candidate run](security-lifecycle.md#candidate-hosted-verification) at `eb0c7c9` passed functional checks and log confidentiality review. Its security gate remained blocked. The [hosted CI result](security-lifecycle.md#first-github-hosted-ci-run) for development commit `c45227e` is historical. Review [Phase 12B readiness](public-release-readiness.md) and the [release policy](ci.md).
 
 ## Verify the snapshot before making changes
 
@@ -22,7 +22,7 @@ Check that the deployment wrappers remain executable. Run [offline checks](../CO
 
 1. Review the [operator confirmations](public-release-readiness.md#operator-confirmations) and remaining third-party obligations. Mailbox ownership, prior use and MFA were confirmed. No fresh delivery test was performed.
 2. Verify the root commit, public author identity and absence of inherited remotes. Do not reinitialize the repository or import development history. Refresh the manifest and review any later edits before transfer.
-3. Only after separate approval, use a fresh empty private destination under the approved owner for initial hosted verification. Transfer only the reviewed main branch. Keep the development repository private and separate.
+3. Confirm the existing private destination and approved owner. Review only the intended candidate history for publication. Keep the development repository private and separate.
 4. Verify push and pull request behavior on the exact revision, including that the aggregate gate rejects outstanding findings. Record run links privately. Apply the checks below before any separately authorized source visibility decision. Do not bypass failed checks.
 
 ## Operator review on GitHub

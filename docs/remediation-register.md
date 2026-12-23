@@ -102,3 +102,17 @@ See the [gate review](gate-triage.md), [54 Bandit decisions](bandit-review.csv),
 - Two B607 findings in the host acceptance script and one B108 worker heartbeat finding were addressed. Revalidate the host probe on dedicated hardware before the next GPU decision.
 - A6 remains mitigated. Six installed pip matches cleared. All 53 high application matches remain. The current Alpine database contains libxslt. Do not attribute its unresolved coverage to the current slim gateway.
 - A7 remains open. No real credential was identified in the five reviewed snapshot matches. A3 and all existing deployment limits remain in force.
+
+## OpenSSL CVE-2026-120664
+
+**Open · applicability unresolved · no exception.** The [hosted scan at eb0c7c9](security-lifecycle.md#candidate-hosted-verification) added one advisory across three Debian binary packages from the same OpenSSL source. All three were installed at `3.5.10-1~deb13u1`.
+
+| Package | Trivy severity |
+| --- | --- |
+| `libssl3t64` | UNKNOWN |
+| `openssl` | UNKNOWN |
+| `openssl-provider-legacy` | UNKNOWN |
+
+[Debian’s tracker](https://security-tracker.debian.org/tracker/CVE-2026-120664) lists the Trixie security version as vulnerable. Debian considers the issue minor and postponed the fix until the next OpenSSL Debian Security Advisory. No fixed Trixie version was listed at review.
+
+The scan establishes package presence. Whether the application reaches the affected certificate verification path remains unresolved. Localhost deployment still permits outbound TLS connections to external sources, so exposure to untrusted certificate chains remains a residual risk. Keep certificate verification enabled and retain all three matches. Review runtime TLS library use, monitor Debian updates and verify a fixed version in a future rebuild and rescan before closing the finding. All 212 earlier matches retain their recorded dispositions.

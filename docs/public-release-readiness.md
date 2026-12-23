@@ -1,6 +1,6 @@
 # Phase 12B · Experimental source readiness
 
-**22 December 2026 · Separate local candidate.** No public transfer or production release has been approved.
+**Experimental source candidate · hosted review at `eb0c7c9`.** No public transfer or production release has been approved.
 
 | Scope | Recommendation |
 | --- | --- |
@@ -8,6 +8,10 @@
 | Public experimental source | Hold for operator approval, third-party review and private hosted verification of the exact export |
 | Production or shared deployment | No-go. The security gate remains blocked |
 | Wheels, images, models or intelligence datasets | No distribution authorized |
+
+## Hosted evidence
+
+[Hosted verification](security-lifecycle.md#candidate-hosted-verification) passed all 755 tests, CPU deployment checks and the downloaded log confidentiality review. The application image returned 215 matches including 53 high, and the database image returned zero. The [new OpenSSL advisory](remediation-register.md#openssl-cve-2026-120664) remains unresolved. The gate blocked production release. Operator review of experimental source visibility remains separate.
 
 ## Origin and scope
 
@@ -26,7 +30,7 @@ Elijah Hines is the sole maintainer. The operator confirmed ownership and previo
 1. Review the upstream attributions and sanitized advisory evidence for public distribution. The [notices](../THIRD_PARTY_NOTICES.md) preserve third-party terms. No feed articles, third-party binaries or model weights are supplied.
 2. Confirm the visible synthetic banner, original fixture content and intended public metadata. The old screenshots and private history remain excluded. Never publish the development repository or merge its history into this tree.
 3. Keep the designated email available for confidential reports. Enable and test GitHub private vulnerability reporting when available. Once enabled, it will be primary, with email as the fallback.
-4. Follow the [operator checklist](publication.md). Review the fresh destination, run the exact candidate in private hosted CI and check access, retained logs and protections. The historical run on `c45227e` is evidence about a different revision.
+4. Follow the [operator checklist](publication.md). Review the destination, verify the final publication revision in private hosted CI and check access, retained logs and protections. The historical run on `c45227e` is evidence about a different revision.
 5. Obtain explicit operator authorization for source visibility. Preserve [release policy](ci.md), security disclosures and the blocked aggregate check. No exception is activated or implied.
 
 ## Local snapshot verification
@@ -37,7 +41,7 @@ The five new PNGs were captured in Chromium from the actual Streamlit dashboard 
 
 Local checks included the 727-test offline suite in a clean copy, dependency consistency, documentation links, all screenshot references, Compose configuration rendering, actionlint and secret and static analysis. The 51 existing Bandit findings and five reviewed detector matches remain visible. The separate demo harness produced no Bandit findings. Full-file secret scanning was performed before initializing the independent repository. Pattern checks do not prove absence of all sensitive content.
 
-No new hosted CI, database integration, image build, deployment, live feed, model inference or GPU run was performed for this export. The remaining sections preserve prior Phase 12A evidence, including its coverage limitations.
+At initial export, no new hosted CI, database integration, image build, deployment, live feed, model inference or GPU run was performed. The remaining sections preserve prior Phase 12A evidence, including its coverage limitations.
 
 ## Security reassessment from Phase 12A
 

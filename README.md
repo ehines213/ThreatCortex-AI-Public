@@ -8,7 +8,7 @@ It preserves publisher attribution, connects articles to CVEs and ranks evidence
 
 [Dashboard showcase](#dashboard-showcase) · [Quick start](#quick-start) · [Operator guide](docs/operator-guide.md) · [REST API](#read-only-api) · [Security review](docs/gate-triage.md) · [Roadmap](ROADMAP.md)
 
-> **Release hold.** The development repository passed its first hosted functional checks. This separate source snapshot has only been verified locally. Outstanding security findings still block release. No pending exception is active. Keep this candidate off shared hosts, public interfaces, tunnels and reverse proxies.
+> **Release hold.** The experimental source candidate passed hosted functional checks at `eb0c7c9`. Outstanding security findings still block release. No pending exception is active. Keep this candidate off shared hosts, public interfaces, tunnels and reverse proxies.
 
 **Synthetic dashboard demonstration.** Explore ten fictional reports and seven simulated vulnerability records. No live feed, database or model was used for these captures. [Run the isolated demo](docs/screenshots/README.md#run-the-demo).
 
@@ -162,6 +162,12 @@ Try `GET /api/v1/intelligence?kev=true&limit=10` in an authenticated client. Lis
 ### Phase 12B source snapshot
 
 The local offline suite passed 727 tests, including two new demonstration checks. The [candidate review](docs/public-release-readiness.md) distinguishes these results from earlier development builds. This repository starts with an independent root commit and carries no development history.
+
+### Hosted verification of the experimental candidate
+
+At `eb0c7c9`, **all 755 tests passed** (727 offline and 28 PostgreSQL integration tests). CPU deployment checks passed. The [hosted log review](docs/security-lifecycle.md#candidate-hosted-verification) found no confidential disclosures in the downloaded archive.
+
+The application image had **215 findings, including 53 high-severity matches**. The database image had zero findings. One [OpenSSL advisory](docs/remediation-register.md#openssl-cve-2026-120664) accounts for three additional package matches. The aggregate security gate remains blocked. Experimental source publication requires separate operator approval.
 
 ### First GitHub-hosted CI run in the development repository
 
